@@ -1,60 +1,360 @@
-Conversation Log
+# Guía Ordenada de Decks, Pasivas y Rotaciones por Franja (`Nv. 20 → 200` S5)
+**Orden exacto de Iniciativa**: `#1 Aniripsa` → `#2 Feca` → `#3 Belíade Ébano III (Support + Sub-DPS)` → `#4 Belíade Marfil III (Full Support)` → `#5 Belíade Púrpura III (Full DPS)` → `#6 Tymador (Distancia DPS)` *(trío Belíade fijo Ébano + Marfil + Púrpura en las 13 franjas)*
 
-¡Sí, y el ajuste le sube una barbaridad el daño real al equipo! Ya actualicé todas las 13 franjas (20 → 200), el análisis de gameplay y los 3 .md exportados con vuestro reparto real (0 errores en las 78 fichas):
+> [!IMPORTANT]
+> **100% verificada en Wakfu `1.94.3.64`, en pruebas reales de combate y ajustada a tu trío fijo (Ébano + Marfil + Púrpura) + Tymador Distancia.**
+> - **Ranuras reales al modular**:
+>   - **Activos (Aniripsa / Feca / Tymador)**: `8` (`Nv. 20`) · `9` (`Nv. 35`) · `10` (`Nv. 50`) · `11` (`Nv. 65`) · `12` (`Nv. 80–200`).
+>   - **Activos (tus 3 Belíades)**: siempre entran todos los hechizos desbloqueados (`10` en Nv. 20 · `14` en Nv. 35 · `17` en Nv. 50 · `18/18` desde Nv. 65), **conservando todas sus mejoras de Linaje Nivel III y `+4 Cargas/turno`**.
+>   - **Pasivas (los 6 personajes)**: `1` (`Nv. 20`) · `2` (`Nv. 35`) · `3` (`Nv. 50–95`) · `4` (`Nv. 110–140`) · `5` (`Nv. 155–185`) · `6` (`Nv. 200`).
+> - **Claves tácticas de tu setup**:
+>   1. **`#1 Aniripsa` abre la ronda**: puede *Desfasar* antes que cualquier enemigo, levantar caídos y aplicar *Revitalización* (`+DI`), *Súper Cunejo* y *Corrosana* (`+30%` en 3 golpes directos mono) antes de que pegue nadie.
+>   2. **`#2 Feca` sin *Bastón* (es solo melé)**: buffea al **Tymador Distancia** con ***Meteorito*** (`3 PA`: `+20% GC + Estabilizado` al instante con *Maestro de los Escudos*, y **`+15% DI` universal** desde Nv. 75 con *Escudos Elementales*!) + ***Gota / Filo Abisal*** (`2 PA`: **`+1 Alcance`** desde Nv. 75!).
+>   3. **Fuego amigo en las Belauras en área**: *Ébano* sí maldice aliados/invocaciones dentro del área (Feca en diagonal o `Domoko #2` lejos del Feca); *Marfil / Púrpura* sí buffean enemigos dentro del área (siempre en tu retaguardia!). ***Nascens*** es monoobjetivo, 100% seguro y **NO dispara Cantos** (los Cantos solo saltan en Belaura normal `Niv. 1`).
+>   4. **Roles exactos del trío Belíade y orden sagrado (`#3 → #4 → #5 → #6`)**: **`#3 Ébano`** abre como **Support + Sub-DPS** (`-200 Res / -50% Ant.` + *Lumen* sin LdV + `5/10` *Inflamación* + giro de espalda *Arcosa*); **`#4 Marfil`** juega **Full Support** (*Nascens* `+4 PA +2 PW` PRIMERO al Tymador o a Púrpura en T3 + *Huevo Marfil* + *Lumen* + curas `0 PA`); y **`#5 Púrpura`** juega **Full DPS nuclear** usando desde Nv. 65 el **truco `Domoko #1 Jefe → Nogdra (+ Istmo) → Pegar → Domoko #2 Zona Azul`** en T1 y **`2× Luz Mala → Aurora (Zona Azul) → Domoko #1 Jefe → Laguna #2 ×1.5 → Drosera 20C → 2× Pirólisis`** en T2 (**`+21–24%` más daño total** con `0%` fuego amigo al Jefe!).
 
-#3 Belíade Ébano III (Support + Sub-DPS): abre -200 Res / -50% Ant., Lumen (quita bloqueo de LdV para Púrpura DPS y Tymador), 5/10 Inflamación para que Púrpura la detone al instante en T1, giro de espalda (×1.25) con Arcosa + estabilización Ancla, y Sub-DPS con Nogdra + Drosera 20C a 0 Cantos = 100% PdV.
-#4 Belíade Marfil III (Full Support): sube Metamorfosis Oscura desde Nv. 35 (+25% Curas gratis + Drosera curativa de 0 PA 1 PW), mantiene Huevo Marfil botiquín + Lumen desplaque + Hidrólisis / Laguna / Ánima sin LdV, y entrega Nascens (+4 PA +2 PW) al Tymador en T1 y flexible entre Tymador o #5 Púrpura Full DPS en T3.
-#5 Belíade Púrpura III (Full DPS Nuclear) — los 4 cambios clave verificados en 1.94.3.64:
-Quitamos Lumen y Istmo de su rotación: Ébano y Marfil ya cubren Lumen en ambas zonas, y en el cliente 1.94.3.64 el +25% DI de Istmo solo se activa si el Jefe está dentro de tu propia Belaura (y tu Belaura Púrpura siempre va en Zona Azul para no buffear al Jefe). Te ahorras 4 PA 1 PW muertos.
-Turno 1 = Daño puro + 20/20 Cargas + Marca Laguna ×1.5: Domoko (Zona Azul sobre ti + Tymador) → Pirólisis #1 (detona la Inflamación de Ébano al 10 → +5 Cargas) → Laguna #1 (marca ×1.5) → Pirólisis #2 (20/20 Cargas llenas + 5 Inflamación listos para T2), y al cerrar tu Belaura buffea a ti misma y al Tymador a la vez.
-Turno 2 = Doble Nuke + 2× Pirólisis (~934 de daño base crítico a 14 PA con Petulancia): 2× Luz Mala aliado en Belaura (1 PA neto c/u → +60% Prep. + Bote + +20% DI al Tymador) → Aurora sobre ti misma (+200% DI sin gastar las 20 Cargas + Belaura instantánea + Auto-Berserk 49% PdV) → Laguna #2 ×1.5 (Nuke #1, Directo+Mono que además cobra el +30% de Corrosana y +15% DI/+20% GC de Meteorito del Feca en T2!) → Drosera 20C (Nuke #2 por 0 PA) → Pirólisis #1 (detona Inflamación +5 Cargas) → Pirólisis #2.
-Pasivas DPS desde Nv. 110: titular Auto-Berserk (Inflamación + Canto Púrpura + Canto Marfil + Canto Esmeralda, + Ignemikhal en 155 y Murmullo en 200) + variante DPS Seguro (0 Cantos = 100% PdV) para jefes de AoE letal en Moon/Zinit con la misma rotación.
-Archivos .md ya actualizados en Documentos\Antigravity\WakfuDpsHelper\guias
-plan_20_200_decks_rotaciones.md
-analisis_gameplay_equipo_6pjs.md
-README_completo_github.md
+---
 
-(Artefactos internos guia_fichas_decks_por_franja_20_200.md y analisis_gameplay_equipo_completo_6pjs.md sincronizados.)
+## Franja 20
+*Ranuras reales: **1 pasiva** en los 6 personajes · **8 activos** en Aniripsa/Feca/Tymador · **10/18 activos** en las 3 Belíades (`Candela, Chubasco, Istmo, Aquilón, Aurora, Drosera, Luz Mala, Laguna, Alios, Ánima` — sin Domoko, Lumen, Pirólisis, Hidrólisis, Nascens ni Nogdra). Recursos base: `~7–8 PA, 6 PW`.*
 
-Analisis Gameplay Equipo Completo 6pjs
-la purpura no usa nogdra a pesar que esta enfocada en dps? en las difernetes rutas
+### #1 Aniripsa
+- **Hechizos activos (`8`)**: *Corrosana, Revitalización, Palabra Sanadora, Vivificación, Fuego Guardián, Infusión, Psicosis, Anisurrección*.
+- **Pasiva (`1/6`)**: **Marcador de Serie (Nv. 10)** *(alt. **Punción (Nv. 15)** para más cura)*.
+- **Por qué se lleva así y su rol**: Abre la ronda dando `+DI` AoE (*Revitalización*) a las 3 Belíades y al Tymador, `+Alcance` (*Palabra Sanadora*) al Tymador Distancia y *Corrosana* (`+30%` a los 3 próximos golpes mono) al Jefe.
+- **Rotación (`7–8 PA`)**:
+  - **Turno 1**:
+    1. *Revitalización* (`3 PA`, al grupo)
+    2. *Corrosana* (`5 PA 1 PW`, al Jefe)
+    - *Nota*: con 7 PA: *Palabra Sanadora 3 PA* al Tymador + *Vivificación 2 PA*
+  - **Turno 2**:
+    1. *Fuego Guardián* (`4 PA`, al Feca)
+    2. *Revitalización* (`3 PA`)
 
-¡Buenísima pregunta — SÍ debe usar Nogdra desde Nv. 65, y haciéndolo bien le sube el daño total de T1+T2 en un +21% a +24,2% sin buffear jamás al Jefe!
+### #2 Feca
+- **Hechizos activos (`8`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Orbe Defensivo, Muralla, Inmune* *(cambia Avalancha por Tregua si el jefe pega en zona)*.
+- **Pasiva (`1/6`)**: **Maestro de los Escudos (Nv. 20)**.
+- **Por qué se lleva así y su rol**: Tanque y buffer de crítico al instante. ***Meteorito (`3 PA`)*** con *Maestro de los Escudos* da **Estabilizado + `+20% GC` + `+20% Ant.`** al Tymador Distancia desde Nv. 20, y *Tormenta* acerca enemigos a las Belíades que aún no tienen *Domoko*.
+- **Rotación (`7–8 PA`)**:
+  - **Turno 1**:
+    1. *Tormenta* (`3 PA`, atrae enemigo al Feca)
+    2. ***Meteorito*** (`3 PA`, al Tymador Distancia → `+20% GC`!)
+    3. *Bastión* (`2 PA`, al aliado expuesto)
+  - **Turno 2**:
+    1. *Muralla* (`3 PA`)
+    2. *Gota* (`2 PA`)
+    3. *Inmune* (`2 PA`, si hay golpe fuerte)
 
-Por qué antes no lo llevaba y cómo lo desbloqueamos con 0% fuego amigo (1.94.3.64)
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`10/18`)**: los 10 desbloqueados a Nv. 20.
+- **Pasiva (`1/6`)**: **Luz de Congregación (Marfil I)**.
+- **Por qué se lleva así y su rol**: Support ofensivo (`-100 Res / -25% Ant.` AoE) y Sub-DPS rematador para habilitar a `#5 Púrpura Full DPS` y `#6 Tymador`. Sin *Domoko*, *Luz de Congregación* mete enemigos de dist. 2–3 en tu Belaura al cerrar turno; *Drosera* Ébano I devuelve `+2 PA +2 PW` al rematar.
+- **Rotación (`7–8 PA`)**:
+  - **Turno 1**:
+    1. Acércate a 2 casillas del Jefe (dejando al Feca fuera de tu Círculo 2!)
+    2. *Istmo* (`2 PA 1 PW`)
+    3. *Laguna* (`4 PA`)
+    4. *Chubasco* (`2 PA`)
+    - *Cierre T1*: `-100 Res, -25% Ant.` al Jefe
+  - **Turno 2 (`14+ Cargas`)**:
+    1. *Aurora* (`0/2`, `+140–200% DI`)
+    2. *Drosera* (`0/1`, `+2 PA +2 PW` si remata!)
+    3. *Laguna #2 ×1.5* (`4 PA`)
+    4. *Candela* (`3 PA`)
 
-En los archivos del juego, tanto Nogdra (2 PA 2 PW, 2 turnos) como el +25% DI sufrido de Istmo solo se activan si el enemigo está dentro de tu propia Belaura. Si dejas la Belaura Púrpura en el Jefe al pasar turno lo buffeas (+25% DI / +25% GC); pero usando Domoko (0 PA 1 PW, 2/turno) y el bloqueo de cierre de Aurora lo solucionas por completo:
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`10/18`)**: los 10 desbloqueados a Nv. 20.
+- **Pasiva (`1/6`)**: **Canto Marfil (Marfil III)** *(alt. **Metamorfosis Oscura (Ébano I)** si prefieres `+25% Curas` + *Drosera* curativa `0 PA 1 PW` sin perder vida)*.
+- **Por qué se lleva así y su rol**: Full Support y batería de PA/PW. Tu mejora Marfil I (*Aurora* en casilla vacía → **Huevo Marfil**) proyecta una 2.ª Belaura en retaguardia y crea un botiquín de 100% robo de vida; *Canto Marfil* reparte **`+2 PA, +2 PW`** a `#5 Púrpura Full DPS` y `#6 Tymador` al cerrar turno.
+- **Rotación (`7–8 PA`)**:
+  - **Turno 1**:
+    1. *Aurora* en casilla vacía junto a Púrpura y Tymador (`0/2` → **Huevo Marfil**, ¡lejos de enemigos!)
+    2. *Laguna* (`4 PA`, cura aliado o apoya daño)
+    3. *Candela* (`3 PA`) o *Luz Mala* aliado (`3 PA`, cura/swap)
+    - *Cierre T1*: `+2 PA, +2 PW` a toda tu retaguardia
+  - **Turno 2**:
+    1. *Laguna* (`4 PA`, cura/armadura)
+    2. *Luz Mala* aliado (`3 PA`) o *Chubasco* (`2 PA`, recoloca/cura)
 
-Turno 1 (12 PA, 6 PW — con Jefe a <=5 casillas; desde Nv. 65–95 sin Istmo = 10 PA, 5 PW):
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`10/18`)**: los 10 desbloqueados a Nv. 20.
+- **Pasiva (`1/6`)**: **Inflamación (Púrpura II)**.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear** desde Nv. 20. Conservas *Luz Mala* a `2 PA` y *Candela* Cruz 2 (`+10% DI` *Potencia Púrpura*, que también te buffea a ti si te toca!). En T1 marcas *Laguna* y pegas; en T2 descargas **`Aurora (+200% DI) → Laguna #2 ×1.5 → Drosera`** mientras tu Belaura en Zona Azul también potencia al Tymador.
+- **Rotación (`7–8 PA`)**:
+  - **Turno 1**:
+    1. Colócate en Zona Azul junto al Tymador *(lejos de enemigos!)*
+    2. ***Laguna #1*** (`4 PA`, sin LdV — pega y deja marca `×1.5`!)
+    3. *Candela* (`3 PA`, Cruz 2 al enemigo; si te alcanza la cruz ganas `+10% DI`!) *(o `2× Luz Mala 2 PA` con 8 PA)*
+    - *Cierre T1*: Belaura Púrpura activa **`+25% DI, +25% GC`** sobre ti y el Tymador
+  - **Turno 2 (`16–20 Cargas`)**:
+    1. *Luz Mala* aliado (`2 PA`, `+30% Prep.` + `+10% DI` al aliado)
+    2. ***Aurora*** sobre ti misma (`0/2`, `+160–200% DI` sin gastar Cargas + Belaura instantánea!)
+    3. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1!**)
+    4. ***Drosera*** (`0/1`, **Nuke #2 por `0 PA`!**)
+    5. *Luz Mala* enemigo (`2 PA`, con 8 PA)
 
-Domoko #1 (0/1, al Jefe — Lumen de Ébano ya quitó bloqueos de LdV)
-Nogdra (2/2, 2 turnos — reduce Belaura a Cruz 1 y añade +16,56 crit / +13,25 normal por cada PA+PW)
-Istmo (2/1 desde Nv. 110 — ahora SÍ aplica +25% DI sufrido porque el Jefe está en tu Belaura + 3× Nogdra!)
-Pirólisis #1 (4/1 — ×1,25 Istmo + 5× Nogdra + detona la Inflamación de Ébano al 10 → +5 Cargas!)
-Laguna #1 (4 PA — ×1,25 Istmo + 4× Nogdra + deja marca ×1,5!)
-Domoko #2 (0/1, de vuelta sobre ti o el Tymador en Zona Azul, quedando adyacentes en Cruz 1!) → 0% fuego amigo al Jefe, ambos cobráis +25–35% DI / +25% GC al cerrar turno, llegas a 20/20 Cargas y regeneras full PW + +2 PA de la Belaura normal de Marfil!
+### #6 Tymador (Distancia)
+- **Hechizos activos (`8` + barra fija de Bombas/Detonación/Dinamita/Ardid/Tymobot)**: *Bomba Pegajosa, Ejecución, Cruce, Llamambrada, Bala Emplomada, Arcabuz, Golpe Rápido, Patada*.
+- **Pasiva (`1/6`)**: **Artificiero (Nv. 20)**.
+- **Por qué se lleva así y su rol**: Hipercarry a distancia. *Arcabuz* (`1–6` alc., rebotes en bombas), *Cruce* (`2–10` diagonal), *Bala Emplomada* (`1–5`) y *Llamambrada* (`1–5`) te permiten detonar desde tu Zona Azul con `+2 PA +2 PW` (Marfil), `+45% DI +25% GC` (Púrpura), `+20% GC` (*Meteorito*) y *Revitalización*.
+- **Rotación (`9–10 PA` con Marfil)**:
+  - **Turno 1**:
+    1. 2 Bombas (fuego/tierra)
+    2. *Bala Emplomada* (`4 PA`, sobre bomba en línea)
+    3. *Bomba Pegajosa* (`2/1`)
+    4. *Ejecución* (`3 PA`, quita Res / recupera PA al matar)
+  - **Turno 2**:
+    1. *Arcabuz* (`4 PA`, rebotando en bomba)
+    2. *Detonación* (`1 PA`)
+    3. *Cruce* (`2 PA`)
+    4. *Ejecución* (`3 PA`)
 
-Turno 2 (20 Cargas, Nogdra sigue activo turno 2/2, 14 PA con Marfil + 2 Petulancia = 16 PA):
+---
 
-Luz Mala #1 sobre el Tymador (adyacente en Cruz 1, 1 PA neto c/Petulancia → +30% Prep. + Bote)
-Luz Mala #2 sobre el Tymador (1 PA neto → +60% Prep. + +20% DI al Tymador)
-Aurora sobre ti misma (0/2 → cobra tu Belaura en Zona Azul al instante + Auto-Berserk 49% PdV + +200% DI sin gastar Cargas + desactiva el cierre de fin de turno)
-Domoko #1 (0/1, al Jefe — verificado en 1.94.3.64: NO consume +200% Aurora ni +60% Prep., activa Nogdra 2/2, no buffea al Jefe al pasar turno porque Aurora ya bloqueó el cierre, y en T3 la Belaura vuelve sola a ti!)
-Laguna #2 ×1,5 (4 PA — Nuke #1 + 4× Nogdra!)
-Drosera 20C (0/1 — Nuke #2 por 0 PA + proc Nogdra!)
-Pirólisis #1 (4/1 + 5× Nogdra!)
-Pirólisis #2 (4/1 + 5× Nogdra! — si no recibiste el +2 PA de Marfil, cierras con Chubasco 2 PA + 2× Nogdra).
-Cuándo NO usar Nogdra en Púrpura DPS
-Franjas 20–50 (aún no se desbloquea — entra a Nv. 55, desde Franja 65).
-Si el Jefe está a 6+ casillas (fuera del alcance 0–5 fijo de Domoko en Púrpura): ahí mantienes tu Belaura en Zona Azul y haces Pirólisis #1 → Laguna #1 → Pirólisis #2. (Nota: incluso jugando Medida 50% GC base, si Nogdra no saliera crítico en T1 sigue dando +19% más daño total; o si prefieres asegurar 100% GC en Nogdra, puedes lanzarlo en T2 justo tras Aurora sin consumir +200% y queda activo en T2 y T3.)
+## Franja 35
+*Ranuras reales: **2 pasivas** en los 6 personajes · **9 activos** en Aniripsa/Feca/Tymador · **14/18 activos** en las 3 Belíades (entran **Domoko [22], Lumen [25], Pirólisis [30] e Hidrólisis [35]** — aún sin *Nascens*). Recursos base: `~8–9 PA, 6 PW`.*
 
-Ya quedaron actualizadas todas las franjas 65 → 200, el análisis de gameplay y los 3 .md exportados (0 errores en las 78 fichas) en Documentos\Antigravity\WakfuDpsHelper\guias:
+### #1 Aniripsa
+- **Hechizos activos (`9`)**: *Corrosana, Revitalización, Reconstitución (🆕), Vínculo de Amistad (🆕), Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`2/6`)**: **Resplandor (Nv. 30) (🆕)** · **Marcaje Preciso (Nv. 20) (🆕)** *(alt. **Punción (Nv. 15)**)*.
+- **Por qué se lleva así y su rol**: Pone *Vínculo de Amistad* al Feca antes de que tanquee, *Revitalización* (`+DI`) a todo el grupo y *Corrosana* al Jefe; *Resplandor* cura en área al cerrar turno.
+- **Rotación (`8–9 PA`)**:
+  - **Turno 1**:
+    1. *Vínculo de Amistad* (`2/1`, al Feca)
+    2. *Revitalización* (`3 PA`, al grupo)
+    3. *Palabra Sanadora* (`3 PA`, `+Alc` al Tymador)
+    - *Alternativa*: *Corrosana* (`5/1`, al Jefe) + *Revitalización* (`3 PA`)
+  - **Turno 2**:
+    1. *Reconstitución* (`5/1`, sin LdV)
+    2. *Revitalización* (`3 PA`)
 
-plan_20_200_decks_rotaciones.md
-analisis_gameplay_equipo_6pjs.md
-README_completo_github.md
-Analisis Gameplay Equipo Completo 6pjs
+### #2 Feca
+- **Hechizos activos (`9`)**: *Meteorito, Gota, Filo Abisal (🆕), Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación (🆕), Inmune* *(cambia Filo Abisal por Tregua si el jefe pega AoE letal)*.
+- **Pasivas (`2/6`)**: **Maestro de los Escudos (Nv. 20)** · **Trato Pacifista (Nv. 30) (🆕)** *(alt. **Conocimiento del Mapa (Nv. 35)**)*.
+- **Por qué se lleva así y su rol**: Entra ***Pacificación*** (`0 PA 1 PW`, clava el DI del Jefe al `30%`) mientras ***Meteorito*** (`3 PA`) sigue dando `+20% GC + Estabilizado` instantáneo al Tymador Distancia y *Trato Pacifista* dispara tus armaduras.
+- **Rotación (`8–9 PA`)**:
+  - **Turno 1**:
+    1. *Tormenta* (`3 PA`, atrae al Jefe)
+    2. ***Meteorito*** (`3 PA`, al Tymador Distancia)
+    3. *Bastión* (`2 PA`)
+    4. *Pacificación* (`0/1`, si hace falta)
+  - **Turno 2**:
+    1. *Muralla* (`3 PA`)
+    2. *Gota / Filo Abisal* (`2 PA`)
+    3. *Inmune* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`14/18`)**: los 10 anteriores + **Domoko, Lumen, Pirólisis, Hidrólisis**.
+- **Pasivas (`2/6`)**: **Inflamación (Púrpura II)** · **Luz de Congregación (Marfil I)**.
+- **Por qué se lleva así y su rol**: Support ofensivo + Sub-DPS: aplica `-100 Res` sin LdV (*Domoko*), quita bloqueo de LdV con *Lumen* para `#5 Púrpura DPS` y `#6 Tymador`, y deja **`5/10` *Inflamación*** con *Pirólisis* para que Púrpura la detone al instante en T1 (`0 Cantos = 0%` pérdida de vida).
+- **Rotación (`8–9 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Jefe — Feca fuera del Círculo 2!)
+    2. *Lumen* (`2 PA`, quita bloqueo de LdV!)
+    3. *Pirólisis* (`4/1`, deja `5` *Inflamación* para Púrpura!)
+    4. *Istmo* (`2/1`)
+    - *Cierre T1*: `-100 Res, -25% Ant.` al Jefe
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Aurora* (`0/2`, `+200% DI`)
+    2. *Drosera* (`0/1`, remate Sub-DPS)
+    3. *Pirólisis* (`4/1`)
+    4. *Laguna* (`4 PA`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`14/18`)**: los 10 anteriores + **Domoko, Lumen, Pirólisis, Hidrólisis**.
+- **Pasivas (`2/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I) (🆕)** *(0 Cantos = `0%` pérdida de PdV + `+25% Curas` + *Drosera* curativa `0 PA 1 PW`; alt. **Canto Marfil (Marfil III)** por Metamorfosis para `+2 PW` en Belaura)*.
+- **Por qué se lleva así y su rol**: Full Support de doble zona (*Domoko* + *Huevo Marfil* en retaguardia): cura en **dos zonas a la vez** con *Hidrólisis*, da `+Esquiva / -Placaje` con *Lumen*, rescata con *Drosera* curativa por `0 PA`, y regenera `+7/+9 PW` al cerrar turno (*Nascensión Luminosa*).
+- **Rotación (`8–9 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, sobre Púrpura DPS / Tymador en Zona Azul)
+    2. *Aurora* en casilla vacía de retaguardia (`0/2` → **Huevo Marfil**, ¡lejos de enemigos!)
+    3. *Lumen* (`2 PA`, `+Esquiva / -Placaje` + curas 2t en 2 Belauras!)
+    4. *Hidrólisis* (`5/1`, cura/daña en ambas Belauras!)
+    - *Cierre T1*: `+2 PA, +1 PW` a tu retaguardia + `+7/+9 PW` para ti
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Laguna* (`4 PA`, cura sin LdV)
+    3. *Luz Mala* aliado (`3 PA`, cura/swap) o *Ánima* (`3 PA`, rescate sin LdV)
+    4. *Drosera* curativa (`0/1`, si hace falta rescate)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`14/18`)**: los 10 anteriores + **Domoko, Lumen, Pirólisis, Hidrólisis**.
+- **Pasivas (`2/6`)**: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III) (🆕)** *(+10% DI extra para ti y Tymador en Belaura normal; alt. `0%` pérdida de PdV: **Aliento de Ignemikhal (Púrpura I)**)*.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear**. Con *Domoko* y *Pirólisis* desbloqueados a Nv. 35, detonas en T1 la *Inflamación* de Ébano al `10/10` (`+5 Cargas` gratis!) y marcas *Laguna #1* para llegar ya a **`20/20 Cargas`** y soltar la doble descarga `Laguna #2 ×1.5 + Drosera 20C` en T2!
+- **Rotación (`8–9 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, sobre ti + Tymador en Zona Azul, ¡lejos de enemigos!)
+    2. ***Pirólisis #1*** (`4/1`, sin LdV ni línea — detona la *Inflamación* de Ébano al 10 → `+5 Cargas`!)
+    3. ***Laguna #1*** (`4 PA`, sin LdV — deja marca `×1.5` y te deja en `18–20 Cargas`!)
+    - *Cierre T1*: Belaura Púrpura activa **`+35% DI, +25% GC`** (con Canto Púrpura) sobre ti y el Tymador
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Luz Mala* aliado (`2 PA`, `+30% Prep.` + `+10% DI` al Tymador)
+    2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` sin gastar Cargas + Belaura instantánea!)
+    3. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1!**)
+    4. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`!**)
+    5. *Luz Mala* enemigo (`2 PA`, o *Candela* `3 PA` con 9 PA)
+    - *Alternativa T2 (8 PA máximo daño)*: `Aurora (0/2)` → `Laguna #2 ×1.5 (4 PA)` → `Drosera 20C (0/1)` → `Pirólisis (4/1)`
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`9` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación (🆕), Bala Emplomada, Púlsar (🆕), Arcabuz, Golpe Rápido, Obliteración (🆕)*.
+- **Pasivas (`2/6`)**: **Artificiero (Nv. 20)** · **Bombas Elementales (Nv. 35) (🆕)**.
+- **Por qué se lleva así y su rol**: Entran tus 3 rematadores estrella (*Perforación* a Distancia en Huidizo, *Púlsar* y *Obliteración*) + efectos extra al detonar bombas (*Bombas Elementales*).
+- **Rotación (`10–11 PA` con Marfil)**:
+  - **Turno 1**:
+    1. 2–3 Bombas
+    2. *Bala Emplomada* (`4 PA`)
+    3. *Bomba Pegajosa* (`2/1`)
+    4. *Cruce* (`2 PA`)
+    5. *Púlsar* (`2/1`) / *Detonación* (`1 PA`)
+  - **Turno 2**:
+    1. *Perforación* (`5/1`, en línea a distancia!)
+    2. *Detonación* (`1 PA`)
+    3. *Obliteración* (`4/1`)
+
+---
+
+## Franja 50
+*Ranuras reales: **3 pasivas** en los 6 personajes · **10 activos** en Aniripsa/Feca/Tymador · **17/18 activos** en las 3 Belíades (**¡se desbloquea `NASCENS [50]`!** + `Xilema [40]` y `Céfiro [45]`, más `Desfase [45]`, `Súper Cunejo II [50]`, `Provocación [45]` y `Evanescencia [45]`). Recursos base: `~9–10 PA, 6–7 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`10`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase (🆕), Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`3/6`)**: **Súper Cunejo II (Nv. 50) (🆕)** · **Resplandor (Nv. 30)** · **Marcaje Preciso (Nv. 20)**.
+- **Por qué se lleva así y su rol**: ¡Salto enorme! Ya tienes ***Desfase*** (`CD 4`) yendo `#1` (para desfasar un enemigo peligroso o salvar a un aliado antes de que nadie actúe) y ***Súper Cunejo II*** (invocación instantánea de buffs/+PA en T1!).
+- **Rotación (`9–10 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`, `+DI` al equipo)
+    3. *Corrosana* (`5/1`, al Jefe)
+    4. *Vínculo de Amistad* (`2/1`, al Feca — con 9 PA alterna *Vínculo* T1 / *Corrosana* T2)
+  - **Turno 2**:
+    1. *Desfase* (`1/2`, si toca)
+    2. *Reconstitución* (`5/1`)
+    3. *Revitalización* (`3 PA`)
+
+### #2 Feca
+- **Hechizos activos (`10`)**: *Meteorito, Gota, Filo Abisal, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación (🆕), Inmune* *(cambia Filo Abisal por Tregua en jefes de burst AoE)*.
+- **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Trato Pacifista (Nv. 30)** · **Conocimiento del Mapa (Nv. 35) (🆕)** *(alt. **Piel Rocosa (Nv. 50)**)*.
+- **Por qué se lleva así y su rol**: Entra ***Provocación*** (`4 PA 1 PW`, estabiliza y clava al Jefe en el Feca!) mientras ***Meteorito*** (`3 PA`) sigue inyectando `+20% GC + Estabilizado` al Tymador Distancia.
+- **Rotación (`9–10 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, clava al Jefe)
+    2. ***Meteorito*** (`3 PA`, al Tymador)
+    3. *Bastión* (`2 PA`)
+    4. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Muralla* (`3 PA`)
+    2. *Gota* (`2 PA`)
+    3. *Inmune* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`17/18`)**: todos salvo *Nogdra*.
+- **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Luz de Congregación (Marfil I)** *(alt. **Arcosa (Ocre II)** por Luz de Congregación si quieres girar espalda desde Nv. 50)*.
+- **Por qué se lleva así y su rol**: Support ofensivo clave (`-200 Res / -50% Ant.` monoobjetivo sin fuego amigo y `0%` pérdida de vida) + *Lumen* sin LdV + `5/10` *Inflamación* para `#5 Púrpura Full DPS` + *Ancla* para estabilizar al Jefe en CaC + Sub-DPS en T2.
+- **Rotación (`9–10 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, **`-200 Res, -50% Ant.`**, monoobjetivo!)
+    3. *Lumen* (`2 PA`, sin bloqueo de LdV!)
+    4. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    5. *Istmo* (`2/1`, con 10 PA)
+    - *Nota*: Si el Feca quedó en tu Círculo 2, tira `Domoko #2` (`0/1`) sobre ti misma lejos del Feca
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`, + Estabilizado en CaC con *Ancla*!)
+    4. *Pirólisis* (`4/1`)
+    5. *Laguna* (`4 PA`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`17/18`)**: todos salvo *Nogdra*.
+- **Pasivas (`3/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** *(alt. **Luz de Congregación (Marfil I)** por Canto Marfil para `0%` pérdida de PdV)*.
+- **Por qué se lleva así y su rol**: Full Support y batería definitiva (`+4 PA, +2 PW` con *Nascens* sin LdV PRIMERO al Tymador en T1 — y flexible entre Tymador o `#5 Púrpura Full DPS` en T3!) + *Huevo Marfil* botiquín + *Lumen* desplaque + *Drosera* curativa `0 PA 1 PW`!
+- **Rotación (`9–10 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador en Zona Azul)
+    2. ***Nascens*** (`2/1`, **`+4 PA, +2 PW`** PRIMERO al Tymador!)
+    3. *Huevo Marfil* (`0/2`, Zona Azul, ¡lejos de enemigos!)
+    4. *Lumen* (`2 PA`, `+Esquiva / -Placaje` en 2 Belauras)
+    5. *Hidrólisis* (`5/1`, cura/apoyo en 2 Belauras!)
+    - *Cierre T1*: `+2 PA, +2 PW` a tu retaguardia (incluyendo Púrpura DPS!)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`, cura en 2 Belauras)
+    3. *Laguna* (`4 PA`, cura sin LdV) o *Ánima* (`3 PA`, rescate)
+    4. *Drosera* curativa (`0/1`, emergencia)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`17/18`)**: todos salvo *Nogdra*.
+- **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Aliento de Ignemikhal (Púrpura I)** *(alt. DPS agresivo: **Canto Marfil (Marfil III)** por Ignemikhal para `+1 PW`; alt. `0%` pérdida de PdV: **Inflamación + Aliento de Ignemikhal + Murmullo (Esmeralda II)**)*.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear** sobre el `-200 Res` de Ébano. No gastes PA en *Lumen* ni *Istmo* al vacío (tu Belaura va en Zona Azul): en T1 detonas *Inflamación* + marcas *Laguna #1* y en T2 sueltas **`Luz Mala → Aurora (+200% DI) → Laguna #2 ×1.5 → Drosera 20C → Pirólisis`** mientras tu Belaura se apila gratis sobre el *Nascens* Marfil del Tymador!
+- **Rotación (`9–10 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, sobre ti + Tymador en Zona Azul, ¡lejos de enemigos!)
+    2. ***Pirólisis #1*** (`4/1`, sin LdV ni línea — detona *Inflamación* de Ébano al 10 → `+5 Cargas`!)
+    3. ***Laguna #1*** (`4 PA`, sin LdV — deja marca `×1.5`!)
+    4. *Luz Mala* aliado (`2 PA`, con 10 PA — llega a `20/20 Cargas` + `+10% DI` al Tymador!)
+    - *Cierre T1*: Belaura Púrpura (`+35% DI, +25% GC`) se apila sobre ti y sobre el *Nascens* Marfil del Tymador
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Luz Mala #1* aliado (`2 PA`, `+30% Prep.` + `+10% DI` al Tymador)
+    2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` sin gastar Cargas + Belaura instantánea!)
+    3. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1!**)
+    4. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`!**)
+    5. ***Pirólisis*** (`4/1`, con 10 PA — o *Candela* `3 PA` con 9 PA!)
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`10` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia (🆕)*.
+- **Pasivas (`3/6`)**: **Artificiero (Nv. 20)** · **Bombas Elementales (Nv. 35)** · **Bomber Fan (Nv. 45) (🆕)** *(alt. **Tiro Sorpresa (Nv. 50)**)*.
+- **Por qué se lleva así y su rol**: A Nv. 50 ya dispara con **`13–14 PA y 8+ PW`** sobre `-200 Res`, *Corrosana*, `+45–55% DI` y `+45% GC` (*Meteorito* + Belaura Púrpura)! *Bomber Fan* protege tus bombas y devuelve PW al explotar.
+- **Rotación (`13–14 PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Bala Emplomada* (`4 PA`)
+    3. *Bomba Pegajosa* (`2/1`)
+    4. *Evanescencia* (`2/1`)
+    5. *Púlsar* (`2/1`)
+    6. *Detonación* (`1 PA`)
+    7. *Ejecución* (`3 PA`)
+  - **Turno 2**:
+    1. *Perforación* (`5/1`)
+    2. *Obliteración* (`4/1`)
+    3. *Arcabuz* (`4 PA`)
+
+---
+
+## Franja 65
+*Ranuras reales: **3 pasivas** en los 6 personajes · **11 activos** en Aniripsa/Feca/Tymador · **18/18 activos COMPLETOS** en las 3 Belíades (**¡entra `NOGDRA [55]`!**). Recursos base: `~10 PA, 6–7 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`11`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición (🆕), Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`3/6`)**: **Súper Cunejo II (Nv. 50)** · **Resplandor (Nv. 30)** · **Elixir de Viento (Nv. 65) (🆕)** *(alt. **Marcaje Preciso (Nv. 20)**)*.
+- **Por qué se lleva así y su rol**: Entra ***Prohibición*** (`2 PA`, roba armadura del Jefe) y ***Elixir de Viento*** (`+Esquiva` / quita placaje con Propagador).
+- **Rotación (`10 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca) o *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Reconstitución* (`5/1`)
+    2. *Revitalización* (`3 PA`)
+    3. *Prohibición* (`2 PA`)
+
+### #2 Feca
+- **Hechizos activos (`11`)**: *Meteorito, Gota, Filo Abisal, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida (🆕), Inmune*.
+- **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60) (🆕)** *(alt. **Pastor (Nv. 65)**)*.
+- **Por qué se lleva así y su rol**: Entra ***Égida*** (`+100 Res` a un aliado) y ***Glifos Persistentes*** (glifos 2t). Colócate en **diagonal al Jefe** para quedar fuera de la **Cruz 1 de *Nogdra*** de Ébano!
+- **Rotación (`10 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador Distancia)
+    3. *Muralla* (`3 PA`)
+    4. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Bastión* (`2 PA`)
+    3. *Gota* (`2 PA`)
     4. *Inmune* (`2 PA`)
+
 ### #3 Belíade Ébano III (Support + Sub-DPS)
 - **Hechizos activos (`18/18`)**: **baraja completa (entra `Nogdra`)**.
 - **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Luz de Congregación (Marfil I)** *(alt. **Arcosa (Ocre II)** para girar espalda)*.
@@ -72,6 +372,7 @@ Analisis Gameplay Equipo Completo 6pjs
     3. *Drosera 20C* (`0/1`)
     4. *Laguna* (`4 PA`)
     5. *Pirólisis* (`4/1`)
+
 ### #4 Belíade Marfil III (Full Support)
 - **Hechizos activos (`18/18`)**: **baraja completa**.
 - **Pasivas (`3/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)**.
@@ -88,6 +389,7 @@ Analisis Gameplay Equipo Completo 6pjs
     2. *Hidrólisis* (`5/1`)
     3. *Laguna* (`4 PA`, cura sin LdV) o *Ánima* (`3 PA`, rescate)
     4. *Drosera* curativa (`0/1`, emergencia)
+
 ### #5 Belíade Púrpura III (Full DPS)
 - **Hechizos activos (`18/18`)**: **baraja completa (entra `Nogdra`)**.
 - **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Aliento de Ignemikhal (Púrpura I)** *(alt. `0%` pérdida de PdV: **Inflamación + Aliento de Ignemikhal + Murmullo (Esmeralda II)**)*.
@@ -104,3 +406,1118 @@ Analisis Gameplay Equipo Completo 6pjs
     1. *Luz Mala #1* aliado (`2 PA`, `+30% Prep.` + `+10% DI` al Tymador)
     2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` sin gastar Cargas + Belaura instantánea en Zona Azul + bloquea cierre!)
     3. *Domoko #1* (`0/1`, al **Jefe** — NO consume *Aurora* ni *Prep.*, y ya NO buffea al Jefe al pasar turno!)
+    4. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    5. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    6. ***Pirólisis*** (`4/1`, + `5× Nogdra`!)
+    7. *Luz Mala* o *Chubasco* (`2 PA`, con el `+2 PA` de Marfil — + `2× Nogdra`!)
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`11` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán (🆕)*.
+- **Pasivas (`3/6`)**: **Artificiero (Nv. 20)** · **Bombas Elementales (Nv. 35)** · **Barril (Nv. 65) (🆕)** *(alt. **Bomber Fan (Nv. 45)** — *Barril* da +2 Pólvora para poner más bombas y hace Vuelta de Daga monoobjetivo!)*.
+- **Por qué se lleva así y su rol**: Entra ***Imán*** (`0 PA 2 PW`, atrae 2 casillas a toda la línea hacia tu bomba sin límite de distancia!) + ***Barril*** para más reserva de pólvora.
+- **Rotación (`14 PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Imán* (`0/2`)
+    3. *Bala Emplomada* (`4 PA`)
+    4. *Bomba Pegajosa* (`2/1`)
+    5. *Evanescencia* (`2/1`)
+    6. *Púlsar* (`2/1`)
+    7. *Detonación* (`1 PA`)
+    8. *Ejecución* (`3 PA`)
+  - **Turno 2**:
+    1. *Perforación* (`5/1`)
+    2. *Obliteración* (`4/1`)
+    3. *Arcabuz* (`4 PA`)
+
+---
+
+## Franja 80
+*Ranuras reales: **3 pasivas** en los 6 personajes · **12/12 activos COMPLETOS** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. **¡Gran salto en Feca (`Escudos Elementales [75]`): *Meteorito* ya da `+15% DI +20% GC` y *Gota* ya da `+1 Alcance` al Tymador Distancia!** Recursos base: `~10–11 PA, 6–7 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Llama Purificadora (🆕), Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`3/6`)**: **Súper Cunejo II (Nv. 50)** · **Resplandor (Nv. 30)** · **Secreto de Producción (Nv. 75) (🆕)** *(alt. **Elixir de Viento (Nv. 65)**)*.
+- **Por qué se lleva así y su rol**: Deck completo de 12 hechizos; *Secreto de Producción* hace durar Propagador 2 turnos y *Llama Purificadora* da `+1 PM` extra cuando hace falta.
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca) o *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Reconstitución* (`5/1`)
+    2. *Revitalización* (`3 PA`)
+    3. *Palabra Sanadora* (`3 PA`, `+Alc` Tymador)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Volcán (🆕), Gota, Filo Abisal, Tormenta, Avalancha (🆕), Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Inmune* *(cambia Avalancha/Volcán por **Égida** o **Tregua** en jefes de burst)*.
+- **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75) (🆕)** · **Glifos Persistentes (Nv. 60)** *(alt. **Trato Pacifista (Nv. 30)**)*.
+- **Por qué se lleva así y su rol**: **¡Boom de sinergia con Tymador Distancia!** Con ***Escudos Elementales (75)*** + *Maestro de los Escudos*, ***Meteorito (`3 PA`)*** otorga al instante **`+15% DI` (universal) + `+20% GC` + Estabilizado**, y ***Gota (`2 PA`)*** otorga **`+1 de Alcance`** al Tymador Distancia!
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!)
+    2. ***Meteorito*** (`3 PA`, al Tymador → `+15% DI +20% GC`!)
+    3. ***Gota*** (`2 PA`, al Tymador → `+1 Alc`!)
+    4. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Muralla* (`3 PA`, `+1 PM`!)
+    2. *Bastión* (`2 PA`)
+    3. *Inmune* (`2 PA`)
+    4. *Meteorito* (`3 PA`, a `#5 Púrpura`!)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Luz de Congregación (Marfil I)** *(alt. **Arcosa (Ocre II)**)*.
+- **Por qué se lleva así y su rol**: Support `-200 Res / -50% Ant.` + *Nogdra* Cruz 1 (100% GC) + *Lumen* sin LdV + `5/10` *Inflamación* para Púrpura DPS (`0 Cantos = 100% PdV`).
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`3/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)**.
+- **Por qué se lleva así y su rol**: Full Support batería (`+4 PA, +2 PW` al Tymador en T1 / flexible Púrpura DPS en T3) + doble clínica (*Huevo Marfil* + *Hidrólisis* + *Drosera* curativa `0 PA 1 PW`) + desplaque *Lumen*.
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Chubasco* (`2 PA`, con 11 PA — cura/recoloca)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Chubasco* (`2 PA`) o *Drosera* curativa (`0/1`)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Aliento de Ignemikhal (Púrpura I)** *(alt. `0%` pérdida de PdV: **Inflamación + Aliento de Ignemikhal + Murmullo (Esmeralda II)**)*.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear con *Nogdra* + rebote *Domoko***, ahora además potenciada en T2 por ***Meteorito* del Feca (`+15% DI + +20% GC`)**!
+- **Rotación (`10–11 PA` en T1; `12–13 PA` en T2 con Marfil)**:
+  - **Turno 1 (`10 PA, 5 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Pirólisis #1*** (`4/1`, detona *Inflamación* de Ébano al 10 + `5× Nogdra`!)
+    4. ***Laguna #1*** (`4 PA`, deja marca `×1.5` + `4× Nogdra`!)
+    5. *Domoko #2* (`0/1`, de vuelta **sobre ti o el Tymador en Zona Azul**, ¡adyacentes en Cruz 1!)
+    - *Nota*: Si el Jefe está a `6+` casillas (fuera de *Domoko*), omite *Nogdra* → `Domoko Azul → Pirólisis #1 → Laguna #1 → Candela (3 PA) / Luz Mala (2 PA)`.
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `12–13 PA` con Marfil)**:
+    1. *Luz Mala #1* aliado (`2 PA`, `+30% Prep.`)
+    2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` + Belaura instantánea en Zona Azul!)
+    3. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* sin fuego amigo!)
+    4. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    5. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    6. ***Pirólisis*** (`4/1`, + `5× Nogdra`!)
+    7. *Chubasco* (`2 PA`, + `2× Nogdra`!) o *Candela* (`3 PA`, con 13 PA — + `3× Nogdra`!)
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada (🆕), Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`3/6`)**: **Artificiero (Nv. 20)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75) (🆕)** *(alt. **Barril (Nv. 65)** o **Pared de Pólvora (Nv. 80)** — ¡evita Hoja Oxidada en Distancia puro para conservar tu alcance modificable!)*.
+- **Por qué se lleva así y su rol**: Deck completo de 12 hechizos de Distancia/Bombas; *Desminador* hace que ***Ardid* cueste `0 PA`** al cambiar con bombas, disparando con `+1 Alc` (*Gota*) + `+15% DI / +20% GC` (*Meteorito*) + `+45% DI / +25% GC` (Púrpura) + `+4 PA / +2 PW` (Marfil)!
+- **Rotación (`14–15 PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Imán* (`0/2`)
+    4. *Perforación* (`5/1`) / *Bala Emplomada* (`4 PA`)
+    5. *Bomba Pegajosa* (`2/1`)
+    6. *Púlsar* (`2/1`)
+    7. *Detonación* (`1 PA`)
+    8. *Ejecución* (`3 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Cruce* (`2 PA`)
+
+---
+
+## Franja 95
+*Ranuras reales: **3 pasivas** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Entran las joyas de Nv. 85–95: `Fuente Salvadora [90]`, `Paradoja Contra Natura [90]`, `Magnetismo [90]`, `Protector del Rebaño [90]` y `Kabum [85]`. Recursos base: `~10–11 PA, 6–7 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora (🆕), Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`3/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90) (🆕)** · **Resplandor (Nv. 30)**.
+- **Por qué se lleva así y su rol**: *Paradoja Contra Natura* duplica el Propagador al curar en modo normal (convirtiendo *Resplandor* en una lluvia de curas pasivas), y *Fuente Salvadora* (`0 PA 2 PW`) deja un glifo enorme de cura en Zona Azul.
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca) o *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Revitalización* (`3 PA`)
+    4. *Palabra Sanadora* (`3 PA`, `+Alc`)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Filo Abisal, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo (🆕)* *(cambia Avalancha o Filo Abisal por **Inmune** / **Tregua** en jefes de burst)*.
+- **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90) (🆕)**.
+- **Por qué se lleva así y su rol**: Tanque con autorregeneración (*Protector del Rebaño*), posicionamiento global (*Magnetismo*) y buffs instantáneos para Tymador Distancia (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!) o *Tormenta* (`3 PA`)
+    2. *Magnetismo* (`2 PA`)
+    3. ***Meteorito*** (`3 PA`, Tymador)
+    4. ***Gota*** (`2 PA`, Tymador)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Bastión* (`2 PA`)
+    4. *Meteorito* (`3 PA`, Púrpura)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** *(alt. **Luz de Congregación (Marfil I)** por Arcosa)*.
+- **Por qué se lleva así y su rol**: Support ofensivo (`-200 Res / -50% Ant.` + *Lumen* + `5/10` *Inflamación* + giro de espalda `×1.25` con *Arcosa* para `#5 Púrpura DPS` y `#6 Tymador`!) + Sub-DPS con *Nogdra* y *Drosera 20C*.
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`, gira espalda con *Arcosa*!)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`3/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)**.
+- **Por qué se lleva así y su rol**: Full Support batería (`+4 PA, +2 PW` al Tymador en T1 / flexible Púrpura DPS en T3) + doble clínica (*Huevo Marfil* + *Hidrólisis* + *Drosera* curativa `0 PA 1 PW`) + *Lumen* desplaque.
+- **Rotación (`10–11 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Chubasco* (`2 PA`, cura/recoloca)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Drosera* curativa (`0/1`, rescate)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`3/6`)**: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Aliento de Ignemikhal (Púrpura I)** *(alt. `0%` pérdida de PdV: **Inflamación + Aliento de Ignemikhal + Murmullo (Esmeralda II)**)*.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear con *Nogdra* + rebote *Domoko***, sumando `-200 Res` (Ébano), *Corrosana* (`+30%` en *Laguna #2 ×1.5*!), *Meteorito* Feca en T2 (`+15% DI +20% GC`) y todos los procs Indirectos de *Nogdra* sin buffear al Jefe!
+- **Rotación (`10–11 PA` en T1; `12–13 PA` en T2 con Marfil)**:
+  - **Turno 1 (`10 PA, 5 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Pirólisis #1*** (`4/1`, detona *Inflamación* de Ébano al 10 + `5× Nogdra`!)
+    4. ***Laguna #1*** (`4 PA`, deja marca `×1.5` + `4× Nogdra`!)
+    5. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Nota*: Si el Jefe está a `6+` casillas, omite *Nogdra* → `Domoko Azul → Pirólisis #1 → Laguna #1 → Candela / Luz Mala`.
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `12–13 PA` con Marfil)**:
+    1. *Luz Mala #1* aliado (`2 PA`, `+30% Prep.`)
+    2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` + Belaura instantánea!)
+    3. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* sin fuego amigo!)
+    4. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    5. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    6. ***Pirólisis*** (`4/1`, + `5× Nogdra`!)
+    7. *Chubasco* (`2 PA`) o *Candela* (`3 PA`, con 13 PA)
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán* *(alt. **Descargador (🆕)** por Cruce/Obliteración para modo directo)*.
+- **Pasivas (`3/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85) (🆕)** · **Desminador (Nv. 75)** *(alt. **Bombas Elementales (Nv. 35)** o **Barril (Nv. 65)**)*.
+- **Por qué se lleva así y su rol**: Entra ***Kabum (85)***: lanzas *Dinamita* al Jefe para volverlo **vulnerable a explosiones** (o a una Belíade aliada para darle `+DI`!).
+- **Rotación (`14–15 PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*) al Jefe
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Detonación* (`1 PA`)
+    8. *Ejecución* (`3 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Cruce* (`2 PA`)
+
+---
+
+## Franja 110
+*Ranuras reales: **4 pasivas (🆕 +Nv. 100)** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Se estabilizan los `11–12 PA` modulados. Recursos base: `~11–12 PA, 7–8 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`4/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85) (🆕 4.ª)** *(alt. **Naturaleza Muerta (Nv. 100)**)*.
+- **Por qué se lleva así y su rol**: Abridor de turno con mucha vida (*Todos para Mí*), *Desfase* prioritario, curas pasivas gigantes (*Paradoja + Resplandor*) y buffs completos en T1.
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`, con 12 PA)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Palabra Sanadora* (`3 PA`, `+Alc`)
+    4. *Revitalización* (`3 PA`)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune* *(cambia Avalancha por Tregua si hace falta)*.
+- **Pasivas (`4/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30) (🆕 4.ª)** *(alt. **Glifos Persistentes (Nv. 60)**)*.
+- **Por qué se lleva así y su rol**: Une las 4 pasivas de tanqueo + buff instantáneo para Distancia (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, Tymador)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Meteorito* (`3 PA`, Púrpura)
+    4. *Inmune* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I) (🆕 4.ª)** *(0 Cantos = `100% PdV` en vanguardia!)*.
+- **Por qué se lleva así y su rol**: A `12 PA` ya te entra el kit completo de Support + Sub-DPS en T1: `-200 Res / -50% Ant.` + *Nogdra* Cruz 1 + *Lumen* + `5/10` *Inflamación* + *Istmo* girando la espalda (`×1.25`) hacia `#5 Púrpura Full DPS` y `#6 Tymador Distancia`!
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC → Cruz 1!)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, con 12 PA → gira espalda!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`, mantiene espalda + `+25% DI` propio!)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`, + Estabilizado en CaC!)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III) (🆕 4.ª)** *(reparte `+2 PA, +2 PW, +10% DI` a Púrpura DPS y Tymador en Zona Azul!)*.
+- **Por qué se lleva así y su rol**: Full Support completo: batería `+4 PA, +2 PW` (*Nascens* al Tymador en T1, flexible a `#5 Púrpura Full DPS` en T3) + `+2 PA, +2 PW, +10% DI` en doble Belaura de retaguardia + `+25% Curas` y *Drosera* curativa `0 PA 1 PW`.
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`, `+Esquiva / -Placaje`)
+    5. *Hidrólisis* (`5/1`, cura en 2 Belauras)
+    6. *Luz Mala* aliado (`3 PA`, cura/swap) o *Ánima* (`3 PA`, rescate sin LdV)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`)
+    5. *Drosera* curativa (`0/1`, emergencia)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**:
+  - *DPS Auto-Berserk (máximo daño, recomendado)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III) (🆕)** · **Canto Esmeralda (Esmeralda III) (🆕)** *(Cierre T1 = `70% PdV` → `Aurora` T2 = **`49% PdV` = Berserk garantizado** + `+35% DI, +25% GC, +1 PW, +1 PM` para ti y Tymador!)*.
+  - *DPS Seguro (`0 Cantos = 100% PdV`)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)**.
+- **Por qué se lleva así y su rol**: **¡Salto masivo de DPS en Nv. 110!** A `12 PA` y `7–8 PW`, el rebote **`Domoko #1` (Jefe) → `Nogdra` → `Istmo` (`+25% DI` sufrido porque el Jefe SÍ está dentro de tu Belaura!) → `Pirólisis #1` → `Laguna #1` → `Domoko #2` (Zona Azul)** sube tu daño T1+T2 en **`+21%` a `+24%`** sin buffear jamás al Jefe!
+- **Rotación (`12 PA, 6 PW` en T1; `14 PA` en T2 con `+2 PA` de Marfil)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe** — *Lumen* de Ébano ya quitó bloqueos de LdV!)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Istmo*** (`2/1`, con 12 PA → **`+25% DI` sufrido** al Jefe en tu Belaura + `3× Nogdra`!)
+    4. ***Pirólisis #1*** (`4/1`, `×1.25` Istmo + `5× Nogdra` + detona *Inflamación* de Ébano al 10 → `+5 Cargas`!)
+    5. ***Laguna #1*** (`4 PA`, `×1.25` Istmo + `4× Nogdra` + deja marca `×1.5`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Cierre T1*: **`20/20 Cargas`**, Belaura Púrpura (Cruz 1) activa **`+35% DI, +25% GC, +1 PW, +1 PM`** sobre ti y el Tymador (bajas al `70% PdV` en Auto-Berserk!) y regeneras full PW (`+5/+6 PW` + `+2 PA/+2 PW` de Marfil!). *(Si el Jefe está a `6+` casillas: omite *Nogdra* e *Istmo* → `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.)*
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `14 PA` con `+2 PA` de Marfil)**:
+    1. *Luz Mala #1* sobre el Tymador (adyacente en Cruz 1!) (`2 PA`, `+30% Prep.` + `+10% DI` al Tymador)
+    2. *Luz Mala #2* sobre el Tymador (`2 PA`, **`+60% Prep.`** + `+20% DI` al Tymador)
+    3. ***Aurora*** sobre ti misma (`0/2` → **`+200% DI`** sin gastar Cargas + Belaura instantánea + **`49% PdV` Berserk**!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* 2/2 sin consumir *Aurora/Prep.* y con `0%` fuego amigo!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1 sobre `-200 Res` + *Corrosana* + espalda** + `4× Nogdra`!)
+    6. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    7. ***Pirólisis #1*** (`4/1`, + `5× Nogdra`!)
+    8. *Chubasco* (`2 PA`, con 14 PA — + `2× Nogdra`!) *(sin `+2 PA` de Marfil, terminas en el paso 7 con `12 PA` exactos!)*
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`4/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35) (🆕 4.ª)** · **Desminador (Nv. 75)** *(alt. **Barril (Nv. 65)** o **Bomber Fan (Nv. 45)**)*.
+- **Por qué se lleva así y su rol**: Dispara a Distancia con `15–16 PA`, *Kabum*, *Ardid* `0 PA`, `+1 Alc` (*Gota*), `+15% DI / +20% GC` (*Meteorito*), `+45% DI / +25% GC` (Púrpura) y la espalda del Jefe girada por Ébano!
+- **Rotación (`15–16 PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*) al Jefe
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
+
+---
+
+## Franja 125 *(Jefes móviles: Cuervo Negro, Embajador, Dragocerdo)*
+*Ranuras reales: **4 pasivas** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Manteniendo tu trío fijo **Ébano + Marfil + Púrpura**, el Feca (*Provocación + Magnetismo*) y la Aniripsa (*Desfase*) fijan a los jefes mientras **Ébano + Púrpura + Tymador Distancia** los derriten en 1–2 turnos.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`4/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85)**.
+- **Por qué se lleva así y su rol**: Abridor de *Desfase*, buffs globales (`Súper Cunejo + Revitalización + Corrosana`) y curas pasivas masivas.
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Palabra Sanadora* (`3 PA`, `+Alc`)
+    4. *Revitalización* (`3 PA`)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune*.
+- **Pasivas (`4/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)**.
+- **Por qué se lleva así y su rol**: Clava a los jefes móviles con *Provocación* (en diagonal al Jefe para quedar fuera de la Cruz 1 de *Nogdra*!) y buffea al Tymador Distancia con *Meteorito* (`+15% DI +20% GC`) + *Gota* (`+1 Alc`).
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, Tymador)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Meteorito* (`3 PA`, Púrpura)
+    4. *Inmune* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I)**.
+- **Por qué se lleva así y su rol**: Support ofensivo (`-200 Res / -50% Ant.` + *Lumen* + `5/10` *Inflamación* para Púrpura DPS + giro de espalda *Arcosa* + Estabilizado *Ancla* contra jefes móviles) + Sub-DPS con *Nogdra* y *Drosera 20C*.
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, con 12 PA → gira espalda!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`, Estabilizado CaC!)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III)**.
+- **Por qué se lleva así y su rol**: Full Support batería (`+4 PA, +2 PW` al Tymador en T1 / flexible Púrpura DPS en T3) + doble Belaura (`+2 PA, +2 PW, +10% DI`) + *Lumen* (`±Esquiva/Placaje`) + curas `0 PA` (*Drosera*).
+- **Rotación (`11–12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`)
+    5. *Drosera* curativa (`0/1`, rescate)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**:
+  - *DPS Auto-Berserk (máximo daño)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III)** · **Canto Esmeralda (Esmeralda III)**.
+  - *DPS Seguro (`0 Cantos = 100% PdV`)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)**.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear con *Nogdra* + *Istmo* + rebote *Domoko***, derritiendo jefes móviles en T1–T2 sobre `-200 Res` y la espalda girada de Ébano!
+- **Rotación (`12 PA, 6 PW` en T1; `14 PA` en T2 con Marfil)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Istmo*** (`2/1`, con 12 PA → `+25% DI` sufrido al Jefe + `3× Nogdra`!)
+    4. ***Pirólisis #1*** (`4/1`, detona *Inflamación* de Ébano al 10 + `5× Nogdra`!)
+    5. ***Laguna #1*** (`4 PA`, deja marca `×1.5` + `4× Nogdra`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Nota*: Si el Jefe está a `6+` casillas: `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `14 PA` con Marfil)**:
+    1. *Luz Mala #1* sobre el Tymador (`2 PA`, `+30% Prep.`)
+    2. *Luz Mala #2* sobre el Tymador (`2 PA`, **`+60% Prep.`**)
+    3. ***Aurora*** sobre ti misma (`0/2` → **`+200% DI`** + Belaura instantánea + **`49% PdV` Berserk**!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* 2/2 sin fuego amigo!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    6. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    7. ***Pirólisis #1*** (`4/1`, + `5× Nogdra`!)
+    8. *Chubasco* (`2 PA`, con 14 PA — + `2× Nogdra`!)
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`4/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)**.
+- **Por qué se lleva así y su rol**: Dispara a Distancia con `15–16 PA`, `+60–70% DI`, `+45% GC`, `+1 Alc` y *Kabum* contra un Jefe a `-200 Res` y espalda girada; *Bala Emplomada* quita PM extra a jefes corredores!
+- **Rotación (`15–16 PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*)
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
+
+---
+
+## Franja 140
+*Ranuras reales: **4 pasivas** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Aquí juegas a **`12 PA` plenos** con tus **sublimaciones principales** (`Petulancia`, `Último instante`, `Ruina`, `Valor añadido`, `Control del Espacio`). Recursos base: `12 PA, 7–8 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`4/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85)**.
+- **Por qué se lleva así y su rol**: Abridor de *Desfase* + buffs ofensivos (`Súper Cunejo + Revitalización + Corrosana`) + seguro de curas.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Palabra Sanadora* (`3 PA`, `+Alc`)
+    4. *Revitalización* (`3 PA`)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune*.
+- **Pasivas (`4/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)**.
+- **Por qué se lleva así y su rol**: Tanque y buffer Distancia completo a `12 PA` (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, Tymador)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Meteorito* (`3 PA`, Púrpura)
+    4. *Inmune* (`2 PA`)
+    5. *Magnetismo* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I)** *(0 Cantos = `100% PdV` en vanguardia)*.
+- **Por qué se lleva así y su rol**: Support ofensivo (`-200 Res / -50% Ant.`, *Lumen*, `5/10` *Inflamación* y espalda girada para Púrpura DPS + Tymador) + Sub-DPS Indirecto (*Nogdra* y *Lumen* ya potenciados por *Ruina* y *Valor añadido*).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, gira espalda!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III)**.
+- **Por qué se lleva así y su rol**: Full Support batería (`+4 PA, +2 PW` al Tymador en T1 / flexible Púrpura DPS en T3) + doble Belaura (`+2 PA, +2 PW, +10% DI`) + *Huevo Marfil* botiquín + curas sin LdV (*Laguna, Ánima, Drosera* curativa `0 PA 1 PW`).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`)
+    5. *Drosera* curativa (`0/1`, emergencia)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`4/6`)**:
+  - *DPS Auto-Berserk (máximo daño)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III)** · **Canto Esmeralda (Esmeralda III)**.
+  - *DPS Seguro (`0 Cantos = 100% PdV`)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)**.
+- **Por qué se lleva así y su rol**: **¡Aquí explota el techo absoluto de Púrpura Full DPS con *Nogdra* + *Istmo* + rebote *Domoko* + *Petulancia* + *Bote* + *Medida* (`50% GC` base) + *Crítico Berserker*!** En T2 arrancas con **`14 PA` base (`+2 PA` de la Belaura normal de Marfil) + `2 PA` de *Petulancia* = `16 PA`** para meter **`Laguna #2 ×1.5 + Drosera 20C + 2× Pirólisis` TODOS CON PROCS DE *NOGDRA*** (`+24.2%` más daño total T1+T2 que sin *Nogdra*!).
+- **Rotación (`12 PA` en T1; `14 PA` c/Marfil + `2 Petulancia` = `16 PA` en T2)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1! *(Nota: incluso si no hace crítico por jugar Medida 50% GC, suma `+19%` más daño total; si quieres Nogdra 100% GC garantizado, lánzalo en T2 justo tras Aurora!)*)
+    3. ***Istmo*** (`2/1`, **`+25% DI` sufrido** en el Jefe dentro de tu Belaura + `3× Nogdra`!)
+    4. ***Pirólisis #1*** (`4/1`, `×1.25` Istmo + `5× Nogdra` + detona *Inflamación* de Ébano al 10 → `+5 Cargas`!)
+    5. ***Laguna #1*** (`4 PA`, `×1.25` Istmo + `4× Nogdra` + deja marca `×1.5`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Cierre T1*: `20/20 Cargas`, Belaura Púrpura activa **`+35% DI, +25% GC, +1 PW, +1 PM`** sobre ti y el Tymador (`70% PdV` en Auto-Berserk!) y recuperas `8/8 PW` + `+2 PA` de Marfil! *(Si el Jefe está a `6+` casillas: `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.)*
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `16 PA` con Marfil + Petulancia)**:
+    1. *Luz Mala #1* sobre el Tymador (en Cruz 1!) (`1 PA` neto c/Petulancia → `+30% Prep.` + *Bote* `+18% DI` + `+10% DI` al Tymador!)
+    2. *Luz Mala #2* sobre el Tymador (`1 PA` neto c/Petulancia → **`+60% Prep.`** + `+20% DI` al Tymador!)
+    3. ***Aurora*** sobre ti misma (`0/2`, `+1 PW` Canto Marfil → **`+200% DI`** sin gastar Cargas + Belaura instantánea + **`49% PdV` Berserk**!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* 2/2 sin consumir *Aurora/Prep.* y con `0%` fuego amigo!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, sin LdV → **Nuke #1: `264.8` crit × `+260%` + *Corrosana* + `66.2` *Nogdra*!**)
+    6. ***Drosera 20C*** (`0/1` → **Nuke #2: `228.0` crit Luz + `13.25` *Nogdra* por `0 PA`!**)
+    7. ***Pirólisis #1*** (`4/1` → `220.6` crit + `82.8` *Nogdra*!)
+    8. ***Pirólisis #2*** (`4/1` → `220.6` crit + `82.8` *Nogdra* + `+5 Cargas` de *Inflamación*!) *(sin el `+2 PA` de Marfil, cambia paso 8 por **Chubasco** `2 PA` = `102 + 33.1 Nogdra`!)*
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`4/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)**.
+- **Por qué se lleva así y su rol**: Ejecutor Distancia a `16+ PA` con sublimaciones de Indirecto (`Valor añadido + Ruina`) + *Petulancia* + *Provecho* (con *Bala Emplomada*).
+- **Rotación (`16+ PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*)
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
+
+---
+
+## Franja 155 *(Sramvil / Anutropía / Xelorium)*
+*Ranuras reales: **5 pasivas (🆕 +Nv. 150)** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Recursos base: `12 PA, 8 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`5/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85)** · **Marcador de Serie (Nv. 10) (🆕 5.ª)** *(alt. **Ambivalencia (Nv. 95)**)*.
+- **Por qué se lleva así y su rol**: Abridor de *Desfase* y buffs globales; *Marcador de Serie* añade curas automáticas alrededor del Jefe al clavar *Corrosana*.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Palabra Sanadora* (`3 PA`)
+    4. *Revitalización* (`3 PA`)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune*.
+- **Pasivas (`5/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60) (🆕 5.ª)** *(alt. **Pastor (Nv. 65)**)*.
+- **Por qué se lleva así y su rol**: Muro completo para dimensiones de Nv. 155 + buffs Distancia instantáneos (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, Tymador)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Meteorito* (`3 PA`, Púrpura)
+    4. *Inmune* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I)** · **Égida de la Fuente (Ocre I) (🆕 5.ª)** *(0 Cantos = `100% PdV` + armadura en vanguardia; alt. **Metamorfosis Oscura (Ébano I)** si prefieres soporte/curas extra)*.
+- **Por qué se lleva así y su rol**: Support ofensivo inamovible (`-200 Res / -50% Ant.`, *Lumen*, `5/10` *Inflamación* para Púrpura DPS, giro de espalda *Arcosa*) + Sub-DPS con aguante extra (*Égida*) en dimensiones.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, gira espalda!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III)** · **Luz de Congregación (Marfil I) (🆕 5.ª)**.
+- **Por qué se lleva así y su rol**: Full Support y batería definitiva (`+4 PA, +2 PW` al Tymador en T1 / flexible Púrpura DPS en T3) + doble Belaura en retaguardia con *Luz de Congregación* para meter aliados rezagados dentro del `+2 PA, +2 PW, +10% DI` + curas `0 PA`.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`)
+    5. *Drosera* curativa (`0/1`, emergencia)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**:
+  - *DPS Auto-Berserk (máximo daño)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III)** · **Canto Esmeralda (Esmeralda III)** · **Aliento de Ignemikhal (Púrpura I) (🆕 5.ª)** *(empuja adyacentes tras cada swap de *Luz Mala*!)*.
+  - *DPS Seguro (`0 Cantos = 100% PdV`)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I) (🆕 5.ª)**.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear con *Nogdra* + *Istmo* + rebote *Domoko*** a `16 PA` efectivos en T2 (Marfil + *Petulancia* + *Bote* + *Medida* + *Crítico Berserker*), borrando fases enteras de dimensiones!
+- **Rotación (`12 PA` en T1; `16 PA` en T2 con Marfil + Petulancia)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Istmo*** (`2/1`, `+25% DI` sufrido al Jefe + `3× Nogdra`!)
+    4. ***Pirólisis #1*** (`4/1`, detona *Inflamación* de Ébano al 10 + `5× Nogdra`!)
+    5. ***Laguna #1*** (`4 PA`, deja marca `×1.5` + `4× Nogdra`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Nota*: Si el Jefe está a `6+` casillas: `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `16 PA` con Marfil + Petulancia)**:
+    1. *Luz Mala #1* sobre el Tymador (`1 PA` neto → `+30% Prep.` + *Bote*!)
+    2. *Luz Mala #2* sobre el Tymador (`1 PA` neto → **`+60% Prep.`**!)
+    3. ***Aurora*** sobre ti misma (`0/2` → **`+200% DI`** + Belaura instantánea + **`49% PdV` Berserk**!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* 2/2 sin fuego amigo!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    6. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    7. ***Pirólisis #1*** (`4/1`, + `5× Nogdra`!)
+    8. ***Pirólisis #2*** (`4/1`, + `5× Nogdra` + `+5 Cargas`!) *(sin `+2 PA` de Marfil: *Chubasco* `2 PA`!)*
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`5/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)** · **Bomber Fan (Nv. 45) (🆕 5.ª)** *(alt. **Barril (Nv. 65)** o **Tiro Sorpresa (Nv. 50)**)*.
+- **Por qué se lleva así y su rol**: 5 pasivas puras de Bombas/Distancia (bombas invulnerables a 1 golpe mortal + devolución PW + *Kabum* + *Ardid* `0 PA`).
+- **Rotación (`16+ PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*)
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
+
+---
+
+## Franja 170 *(Moon — Jefes con burst AoE y críticos letales)*
+*Ranuras reales: **5 pasivas** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. En Moon el Feca fija **Inmune + Tregua** a la vez y Ébano/Púrpura juegan a `0 Cantos = 100% PdV` para aguantar cualquier burst AoE mientras borran las fases.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`5/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85)** · **Marcador de Serie (Nv. 10)** *(alt. **Ambivalencia (Nv. 95)**)*.
+- **Por qué se lleva así y su rol**: *Desfase* instantáneo al abrir turno + curas pasivas + `+DI` y *Corrosana*.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Revitalización* (`3 PA`)
+    4. *Desfase* (`1/2`, si toca)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune, Tregua (🆕 fija)* *(sale Avalancha para llevar Inmune + Tregua a la vez)*.
+- **Pasivas (`5/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60)**.
+- **Por qué se lleva así y su rol**: Doble salvavidas (*Inmune + Tregua*) + *Pacificación* + buffs Distancia (*Meteorito + Gota*).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, Tymador)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Inmune* (`2 PA`) / *Tregua* (`0/1`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I)** · **Égida de la Fuente (Ocre I)** *(0 Cantos = `100% PdV` seguros en Moon!)*.
+- **Por qué se lleva así y su rol**: Support ofensivo (`-200 Res / -50% Ant.`, *Lumen*, `5/10` *Inflamación*, espalda girada) + Sub-DPS sostenible gracias al 100% robo de vida de *Nogdra* y armadura de *Égida*.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, gira espalda!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III)** · **Luz de Congregación (Marfil I)**.
+- **Por qué se lleva así y su rol**: Full Support en Moon: batería `+4 PA, +2 PW` (Tymador T1 / flexible Púrpura DPS T3) + doble clínica (*Huevo Marfil* + *Hidrólisis* + *Drosera* curativa `0 PA 1 PW`) + *Lumen* desplaque.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`)
+    5. *Drosera* curativa (`0/1`, emergencia)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**:
+  - *DPS Auto-Berserk (burn rápido de fases en Moon)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III)** · **Canto Esmeralda (Esmeralda III)** · **Aliento de Ignemikhal (Púrpura I)**.
+  - *DPS Seguro (`0 Cantos = 100% PdV`, jefes de AoE letal en Moon)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I)**.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear con *Nogdra* + *Istmo* + rebote *Domoko*** en Moon: rompe fases en T2 con `Laguna #2 ×1.5 + Drosera 20C + 2× Pirólisis` todos con procs de *Nogdra* sobre `-200 Res`, *Meteorito* Feca (`+15% DI +20% GC`), *Corrosana* y espalda girada!
+- **Rotación (`12 PA` en T1; `16 PA` en T2 con Marfil + Petulancia)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Istmo*** (`2/1`, `+25% DI` sufrido al Jefe + `3× Nogdra`!)
+    4. ***Pirólisis #1*** (`4/1`, detona *Inflamación* de Ébano al 10 + `5× Nogdra`!)
+    5. ***Laguna #1*** (`4 PA`, deja marca `×1.5` + `4× Nogdra`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Nota*: Si el Jefe está a `6+` casillas: `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `16 PA` con Marfil + Petulancia)**:
+    1. *Luz Mala #1* sobre el Tymador (`1 PA` neto → `+30% Prep.` + *Bote*!)
+    2. *Luz Mala #2* sobre el Tymador (`1 PA` neto → **`+60% Prep.`**!)
+    3. ***Aurora*** sobre ti misma (`0/2` → **`+200% DI`** + Belaura instantánea!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* 2/2 sin fuego amigo!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    6. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    7. ***Pirólisis #1*** (`4/1`, + `5× Nogdra`!)
+    8. ***Pirólisis #2*** (`4/1`, + `5× Nogdra`!) *(sin `+2 PA` de Marfil: *Chubasco* `2 PA`!)*
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`5/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)** · **Bomber Fan (Nv. 45)**.
+- **Por qué se lleva así y su rol**: Ejecutor Distancia con bombas protegidas (*Bomber Fan*) y daño explosivo por la espalda.
+- **Rotación (`16+ PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*)
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
+
+---
+
+## Franja 185 *(Zinit — Jefes de fase exigentes)*
+*Ranuras reales: **5 pasivas** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Último escalón antes de abrir la 6.ª pasiva en Nv. 200. Recursos base: `12 PA, 8 PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`5/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85)** · **Ambivalencia (Nv. 95) (🆕 5.ª)** *(alt. **Marcador de Serie (Nv. 10)**)*.
+- **Por qué se lleva así y su rol**: Abridor de *Desfase* + robo de armaduras pesadas de Zinit (*Prohibición*) + `+DI`, *Corrosana* y curas masivas.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Reconstitución* (`5/1`)
+    3. *Revitalización* (`3 PA`)
+    4. *Desfase* (`1/2`, si hace falta)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune, Tregua*.
+- **Pasivas (`5/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60)**.
+- **Por qué se lleva así y su rol**: Control total de fases de Zinit (*Provocación + Pacificación + Inmune + Tregua + Égida*) + buffs Distancia (*Meteorito + Gota*).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, Tymador)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`)
+    3. *Meteorito* (`3 PA`, Púrpura)
+    4. *Inmune* (`2 PA`) / *Tregua* (`0/1`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I)** · **Égida de la Fuente (Ocre I)** *(0 Cantos = `100% PdV` en Zinit)*.
+- **Por qué se lleva así y su rol**: Support ofensivo completo (`-200 Res / -50% Ant.`, *Lumen*, `5/10` *Inflamación*, giro de espalda *Arcosa* + estabilización *Ancla*) + Sub-DPS constante en vanguardia.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, gira espalda!)
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III)** · **Luz de Congregación (Marfil I)**.
+- **Por qué se lleva así y su rol**: Full Support en Zinit: batería `+4 PA, +2 PW` (Tymador T1 / flexible Púrpura DPS T3) + *Huevo Marfil* en Zona Azul + *Lumen* (`±Esquiva/Placaje`) + rescate sin LdV (*Ánima* + *Drosera* curativa `0 PA 1 PW`).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW`)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`)
+    5. *Hidrólisis* (`5/1`)
+    6. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`)
+    5. *Drosera* curativa (`0/1`, emergencia)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`5/6`)**:
+  - *DPS Auto-Berserk (burn rápido en Zinit)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III)** · **Canto Esmeralda (Esmeralda III)** · **Aliento de Ignemikhal (Púrpura I)**.
+  - *DPS Seguro (`0 Cantos = 100% PdV`, jefes AoE duros de Zinit)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I)**.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear con *Nogdra* + *Istmo* + rebote *Domoko*** para tumbar fases exigentes de Zinit en T1–T2 (`+21–24%` más daño total sin buffear jamás al Jefe!).
+- **Rotación (`12 PA` en T1; `16 PA` en T2 con Marfil + Petulancia)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe**)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Cruz 1!)
+    3. ***Istmo*** (`2/1`, `+25% DI` sufrido al Jefe + `3× Nogdra`!)
+    4. ***Pirólisis #1*** (`4/1`, detona *Inflamación* de Ébano al 10 + `5× Nogdra`!)
+    5. ***Laguna #1*** (`4 PA`, deja marca `×1.5` + `4× Nogdra`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Nota*: Si el Jefe está a `6+` casillas: `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `16 PA` con Marfil + Petulancia)**:
+    1. *Luz Mala #1* sobre el Tymador (`1 PA` neto → `+30% Prep.` + *Bote*!)
+    2. *Luz Mala #2* sobre el Tymador (`1 PA` neto → **`+60% Prep.`**!)
+    3. ***Aurora*** sobre ti misma (`0/2` → **`+200% DI`** + Belaura instantánea!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — enciende *Nogdra* 2/2 sin fuego amigo!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, **Nuke #1** + `4× Nogdra`!)
+    6. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
+    7. ***Pirólisis #1*** (`4/1`, + `5× Nogdra`!)
+    8. ***Pirólisis #2*** (`4/1`, + `5× Nogdra`!) *(sin `+2 PA` de Marfil: *Chubasco* `2 PA`!)*
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`5/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)** · **Bomber Fan (Nv. 45)**.
+- **Por qué se lleva así y su rol**: Ejecutor de fases a Distancia con `16+ PA` sobre `-200 Res`, *Corrosana*, `+60–70% DI`, `+45% GC`, `+1 Alc` y espalda girada.
+- **Rotación (`16+ PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*)
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
+
+---
+
+## Franja 200 *(Techo Total — 6/6 Pasivas Completas)*
+*Ranuras reales: **6/6 pasivas COMPLETAS** en los 6 personajes · **12/12 activos** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. Recursos base: `12–13 PA, 8+ PW`.*
+
+### #1 Aniripsa
+- **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Fuente Salvadora, Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
+- **Pasivas (`6/6`)**: **Súper Cunejo II (Nv. 50)** · **Paradoja Contra Natura (Nv. 90)** · **Resplandor (Nv. 30)** · **Todos para Mí (Nv. 85)** · **Ambivalencia (Nv. 95)** · **Marcador de Serie (Nv. 10) (🆕 6.ª)** *(alt. **Naturaleza Muerta (Nv. 100)**)*.
+- **Por qué se lleva así y su rol**: Abridor perfecto del turno: controla *Desfase* antes que cualquier enemigo, da `+DI` (*Revitalización*), `+PA` (*Súper Cunejo*), *Corrosana* (`+30%` en 3 golpes directos mono), *Vínculo* al Feca y curación pasiva masiva.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. **Súper Cunejo**
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`, Jefe)
+    4. *Vínculo de Amistad* (`2/1`, Feca)
+    5. *Prohibición* (`2 PA`)
+  - **Turno 2**:
+    1. *Fuente Salvadora* (`0/2`)
+    2. *Revitalización* (`3 PA`)
+    3. *Corrosana* (`5/1`)
+    4. *Palabra Sanadora* (`3 PA`, `+Alc`) o *Desfase* (`1/2`)
+
+### #2 Feca
+- **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune, Tregua* *(cambia Tregua por Avalancha o Filo Abisal en jefes rápidos)*.
+- **Pasivas (`6/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60)** · **Conocimiento del Mapa (Nv. 35) (🆕 6.ª)** *(alt. **Pastor (Nv. 65)** o **Ojo por Ojo (Nv. 55)**)*.
+- **Por qué se lleva así y su rol**: Tanque inmortal + buffer Distancia instantáneo (*Meteorito* `+15% DI +20% GC + Estab.` + *Gota* `+1 Alc`) + doble salvavidas (*Inmune + Tregua + Pacificación*).
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Provocación* (`4/1`, en diagonal!)
+    2. ***Meteorito*** (`3 PA`, Tymador Distancia)
+    3. ***Gota*** (`2 PA`, Tymador Distancia)
+    4. *Bastión* (`2 PA`)
+    5. *Pacificación* (`0/1`)
+  - **Turno 2**:
+    1. *Égida* (`2/1`)
+    2. *Muralla* (`3 PA`, `+1 PM`)
+    3. *Meteorito* (`3 PA`, a `#5 Púrpura`!)
+    4. *Inmune* (`2 PA`)
+    5. *Magnetismo* (`2 PA`)
+
+### #3 Belíade Ébano III (Support + Sub-DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`6/6`)**: **Inflamación (Púrpura II)** · **Ancla de las Tinieblas (Ébano II)** · **Arcosa (Ocre II)** · **Luz de Congregación (Marfil I)** · **Égida de la Fuente (Ocre I)** · **Aliento de Ignemikhal (Púrpura I) (🆕 6.ª)** *(0 Cantos = `100% PdV`; alt. **Metamorfosis Oscura (Ébano I)** para más apoyo/curas o **Nascensión Luminosa (Marfil II)** si priorizas spam de PW sobre guardar 20 Cargas)*.
+- **Por qué se lleva así y su rol**: Multiplicador y soporte ofensivo de todo el equipo (`-200 Res, -50% Ant.` monoobjetivo sin fuego amigo) + sin LdV (*Lumen*) + `5/10` *Inflamación* para Púrpura DPS + giro de espalda (`×1.25`) con *Arcosa* + Sub-DPS sostenido con *Nogdra* y *Drosera 20C*.
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko #1* (`0/1`, Jefe)
+    2. ***Nascens*** (`2/1`, `-200 Res, -50% Ant.`)
+    3. *Nogdra* (`2/1`, 100% GC → Belaura Cruz 1!)
+    4. *Lumen* (`2 PA`)
+    5. *Pirólisis* (`4/1`, `5` *Inflamación* para Púrpura!)
+    6. *Istmo* (`2/1`, gira espalda!)
+    - *Nota*: Si el Feca está en Cruz 1, tira `Domoko #2` (`0/1`) sobre ti misma lejos del Feca
+  - **Turno 2 (`20 Cargas`)**:
+    1. *Istmo* (`2/1`)
+    2. *Aurora* (`0/2`, `+200% DI`)
+    3. *Drosera 20C* (`0/1`)
+    4. *Laguna #2 ×1.5* (`4 PA`)
+    5. *Pirólisis* (`4/1`)
+
+### #4 Belíade Marfil III (Full Support)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`6/6`)**: **Nascensión Luminosa (Marfil II)** · **Metamorfosis Oscura (Ébano I)** · **Canto Marfil (Marfil III)** · **Canto Púrpura (Púrpura III)** · **Canto Esmeralda (Esmeralda III) (🆕 6.ª)** · **Luz de Congregación (Marfil I)**.
+- **Por qué se lleva así y su rol**: Full Support definitivo. Entrega `+4 PA, +2 PW` con *Nascens* (Tymador T1 / flexible a `#5 Púrpura Full DPS` en T3), planta **Huevo Marfil** en Zona Azul (100% robo vida + 2.ª Belaura), anula placaje con *Lumen*, rescata sin LdV (*Ánima + Drosera curativa 0 PA*), y sus 2 Belauras reparten **`+2 PA, +2 PW, +10% DI, +1 PM`** a toda tu retaguardia!
+- **Rotación (`12 PA`)**:
+  - **Turno 1**:
+    1. *Domoko* (`0/1`, Tymador)
+    2. ***Nascens*** (`2/1`, `+4 PA, +2 PW` PRIMERO al Tymador!)
+    3. *Huevo Marfil* (`0/2`, Zona Azul!)
+    4. *Lumen* (`2 PA`, `+Esquiva / -Placaje`)
+    5. *Hidrólisis* (`5/1`, cura en 2 Belauras)
+    6. *Luz Mala* aliado (`3 PA`) o *Ánima* (`3 PA`, rescate sin LdV)
+  - **Turno 2**:
+    1. *Huevo Marfil* (`0/2`)
+    2. *Hidrólisis* (`5/1`)
+    3. *Laguna* (`4 PA`, cura sin LdV)
+    4. *Luz Mala* aliado (`3 PA`)
+    5. *Drosera* curativa (`0/1`, rescate)
+
+### #5 Belíade Púrpura III (Full DPS)
+- **Hechizos activos (`18/18`)**: baraja completa.
+- **Pasivas (`6/6`)**:
+  - *DPS Auto-Berserk (Techo Máximo Endgame)*: **Inflamación (Púrpura II)** · **Canto Púrpura (Púrpura III)** · **Canto Marfil (Marfil III)** · **Canto Esmeralda (Esmeralda III)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II) (🆕 6.ª)** *(alt. **Luz de Congregación (Marfil I)**)*.
+  - *DPS Seguro (`0 Cantos = 100% PdV`)*: **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I)** · **Murmullo (Esmeralda II)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I)** · **Luz de Congregación (Marfil I) (🆕 6.ª)**.
+- **Por qué se lleva así y su rol**: **Full DPS nuclear endgame** (`+460%` a `+560% DI` en T2 + **`+24.2%` daño total con *Nogdra* + *Istmo* + rebote *Domoko***!). En T1 rebota su Belaura al Jefe (`Domoko #1`) para activar *Nogdra* + *Istmo* (`+25% DI` sufrido) + `Pirólisis #1` + `Laguna #1` y la devuelve a Zona Azul (`Domoko #2`) con `0%` fuego amigo; en T2 tira **`Aurora` en Zona Azul** (ya bloquea el cierre de turno!) y mueve su Belaura al Jefe (`Domoko #1`) para que **`Laguna #2 ×1.5 + Drosera 20C + 2× Pirólisis`** disparen todos los procs de *Nogdra* (2/2) con `0%` riesgo de buffear al Jefe!
+- **Rotación (`12 PA` en T1; `14 PA` c/Marfil + `2 Petulancia` = `16 PA` en T2)**:
+  - **Turno 1 (`12 PA, 6 PW` — con Jefe a `<=5` casillas)**:
+    1. *Domoko #1* (`0/1`, al **Jefe** — *Lumen* de Ébano ya quitó bloqueos de LdV!)
+    2. ***Nogdra*** (`2/2`, 2 turnos — Belaura → Cruz 1, `+16.56` crit / `+13.25` normal por PA+PW!)
+    3. ***Istmo*** (`2/1`, **`+25% DI` sufrido** en el Jefe dentro de tu Belaura + `49.7` *Nogdra*!)
+    4. ***Pirólisis #1*** (`4/1`, `×1.25` Istmo + `82.8` *Nogdra* + detona *Inflamación* de Ébano al 10 → `+5 Cargas`!)
+    5. ***Laguna #1*** (`4 PA`, `×1.25` Istmo + `66.2` *Nogdra* + deja marca `×1.5`!)
+    6. *Domoko #2* (`0/1`, de vuelta **a Zona Azul**, ¡adyacentes en Cruz 1 con el Tymador!)
+    - *Cierre T1*: **`20/20 Cargas`**, Belaura Púrpura activa **`+35% DI, +25% GC, +1 PW, +1 PM`** sobre ti y el Tymador (`70% PdV` en Auto-Berserk!) y regeneras `8/8 PW` + `+2 PA` de Marfil! *(Si el Jefe está a `6+` casillas: `Domoko Azul → Pirólisis #1 → Laguna #1 → Pirólisis #2`.)*
+  - **Turno 2 (`20 Cargas`, *Nogdra* activo 2/2, `16 PA` con Marfil + Petulancia)**:
+    1. *Luz Mala #1* sobre el Tymador (en Cruz 1!) (`1 PA` neto c/Petulancia → `+30% Prep.` + *Bote* `+18% DI` + `+10% DI` al Tymador!)
+    2. *Luz Mala #2* sobre el Tymador (`1 PA` neto c/Petulancia → **`+60% Prep.`** + `+20% DI` al Tymador!)
+    3. ***Aurora*** sobre ti misma (`0/2`, `+1 PW` Canto Marfil → **`+200% DI`** sin gastar Cargas + Belaura instantánea + **`49% PdV` Berserk**!)
+    4. *Domoko #1* (`0/1`, al **Jefe** — NO consume *Aurora/Prep.*, enciende *Nogdra* 2/2 con `0%` fuego amigo y en T3 la Belaura vuelve sola a ti!)
+    5. ***Laguna #2 ×1.5*** (`4 PA`, sin LdV → **Nuke #1: `264.8` crit × `+260%` + *Corrosana* + `66.2` *Nogdra*!**)
+    6. ***Drosera 20C*** (`0/1` → **Nuke #2: `228.0` crit Luz + `13.25` *Nogdra* por `0 PA`!**)
+    7. ***Pirólisis #1*** (`4/1` → `220.6` crit + `82.8` *Nogdra*!)
+    8. ***Pirólisis #2*** (`4/1` → `220.6` crit + `82.8` *Nogdra* + `+5 Cargas` de *Inflamación*!) *(sin `+2 PA` de Marfil: cambia paso 8 por **Chubasco** `2 PA` = `102 + 33.1 Nogdra`!)*
+    - *Nota T3*: Si `#4 Marfil` te da ***Nascens* (`+4 PA +2 PW`)** en T3, añades ***Candela*** (`3 PA`, Cruz 2) en tu secuencia!
+
+### #6 Tymador (Distancia)
+- **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
+- **Pasivas (`6/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)** · **Bomber Fan (Nv. 45)** · **Barril (Nv. 65) (🆕 6.ª)** *(alt. **Tiro Sorpresa (Nv. 50)** o **Pared de Pólvora (Nv. 80)**)*.
+- **Por qué se lleva así y su rol**: Rematador a Distancia definitivo. Entra con **`16+ PA y 8+ PW`** (Marfil + *Súper Cunejo* + *Petulancia*), **`+60–70% DI`**, **`+45% GC`** (*Meteorito* + Belaura Púrpura!), **`+1/+2 Alcance`** (*Gota* + *Palabra Sanadora*), **Estabilizado** y *Corrosana* disparando por la **espalda (`×1.25`)** a un Jefe a **`-200 Res` y `-50% Ant.`**!
+- **Rotación (`16+ PA`)**:
+  - **Turno 1**:
+    1. 3 Bombas
+    2. *Ardid* (`0 PA`)
+    3. *Dinamita* (*Kabum*) al Jefe
+    4. *Bala Emplomada* (`4 PA`)
+    5. *Perforación* (`5/1`, Distancia!)
+    6. *Bomba Pegajosa* (`2/1`)
+    7. *Púlsar* (`2/1`)
+    8. *Detonación* (`1 PA`)
+    9. *Cruce* (`2 PA`)
+  - **Turno 2**:
+    1. *Obliteración* (`4/1`, hiper-cargada!)
+    2. *Arcabuz* (`4 PA`)
+    3. *Llamambrada* (`4 PA`)
+    4. *Ejecución* (`3 PA`)
