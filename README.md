@@ -578,24 +578,76 @@
     3. *Laguna* (`4 PA`, cura sin LdV)
     4. *Chubasco* (`2 PA`) o *Drosera* curativa (`0/1`)
 
-### #5 Belíade Turquesa III (Full DPS — `+2 PA` de Marfil)
-- **Hechizos activos (`18/18`)**: baraja completa.
+### #5 Belíade Turquesa III (Full DPS — `14` Base + `2` Marfil = `16 PA`!)
+- **Hechizos activos (`18/18`)**: baraja completa (¡todos los hechizos incluidos *Nogdra* y *Céfiro* ya están desbloqueados desde Nv. 55!).
 - **Pasivas (`3/6`)**: **Canto Turquesa (Turquesa III)** · **Luz de Congregación (Marfil I)** · **Ancla de las Tinieblas (Ébano II)** *(alt. `0%` pérdida de PdV: **Talaso + Luz de Congregación + Ancla**)*.
-- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2** con **`12–13 PA` constantes** (`+2` Marfil) sin depender de ningún buff del Feca (solo el `+2 PA` constante de Marfil)!
-- **Rotación (`10–11` base + `2` Marfil = `12–13 PA` desde T1)**:
-  - **Turno 1 (`12–13 PA, 2 PW` — SIN *Nogdra* → Glifo #1 `Círculo 2`)**:
-    1. *Domoko* (`0/1`, al **Jefe**)
-    2. ***Hidrólisis*** (`5/1`, **Glifo #1 `Círculo 2` × 2t!**)
+- **Por qué se lleva así y su rol**: **¡Desde Franja 80 ya puedes jugar tanto el Doble Glifo Plan A+ como el T1 Burst completo a `16 PA` (`14` base + `2` Marfil)!** Con `16 PA` tu cuello de botella en T1 son los **PW máximos (`6 PW` vs `7–8 PW`)**: si subes a `7–8 PW` ya desbloqueas *Nogdra + Aurora + Drosera 20C* incluso disparando a `3–4` casillas! *(Para tabla completa `6 / 7 / 8 PW`, ver `deep_research_turquesa_dps.md` Sección 4.8.)*
+- **Rotación Estándar Jefes 2+ Turnos (`16 PA` — Plan A+ Doble Glifo `T1 → T2`)**:
+  - **Turno 1 (`16 PA · 5 PW` — SIN *Nogdra* y SIN *Drosera* → `20/20 Cargas` a `dist. 2` y PW lleno en T2!)**:
+    1. *Domoko* (`0/1`, al **Jefe** — óptimo a `2` casillas con *Huevo Marfil* a `4` casillas detrás; *omítelo en CaC!*)
+    2. ***Istmo*** (`2/1`, `+25% DI` sufrido)
     3. ***Lumen*** (`2 PA`, DoT 2t)
     4. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!)
-    5. `1–2× Chubasco` (`1–2 PA` → **`20/20 Cargas`** y mete mobs al Glifo!)
-  - **Turno 2 (`12–13 PA, 6 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2`!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC propio → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
-    2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` sin gastar Cargas!)
-    3. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** Cruz 1 + `4× Nogdra`!)
-    4. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
-    5. ***Hidrólisis*** (`5/1`, + `6× Nogdra` + **¡PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
-    6. `1–2× Chubasco` (`1–2 PA`, + `1–2× Nogdra`!)
+    5. ***Candela*** (`3 PA`, Cruz 1) *(o `2× Chubasco` `2 PA` para ajustar mobs al Glifo)*
+    6. ***Aurora*** sobre ti misma (`0/2`, **`+160% DI` SIN gastar Cargas!**)
+    7. ***Hidrólisis*** (`5/1`, **`+160%` + Glifo #1 `Círculo 2` × 2t! + `20/20 Cargas`!**)
+  - **Turno 2 (`16 PA` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2`!)**:
+    1. ***Nogdra*** **PRIMERO — ANTES DE `Domoko`!** (`2/2`, `+4 Cargas` gratis hasta `20/20` + Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
+    2. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC para ahorrar `1 PW`!*)
+    3. ***Istmo*** (`2/1`, `+25% DI` + `3× Nogdra`)
+    4. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** — *con `8 PW` dist. / `7 PW` CaC; si tienes solo `6 PW` a distancia, omite *Aurora* y tira *Drosera 20C* al final!*)
+    5. ***Hidrólisis*** (`5/1`, **¡NUKE #1 + PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
+    6. ***Laguna #2 ×1,5*** (`4 PA`, Cruz 1 + `4× Nogdra`!)
+    7. ***Candela*** (`3 PA`, Cruz 1 + `3× Nogdra`!)
+    8. ***Drosera 20C*** (`0/1`, **remate `0 PA`** + *Nogdra* — *con `8 PW` dist. / `7 PW` CaC, o con `6 PW` dist. sin *Aurora*!*)
+- **⚡ Modo T1 Burst desde Nv. `80` (`16 PA` — en orden exacto de lanzamiento)**:
+  - **Instant T1 Kill a Distancia con `6 PW` (`3–4` cas., `0` ticks)**:
+    1. *Domoko* (`0/1`, al Jefe)
+    2. ***Istmo*** (`2/1`)
+    3. ***Laguna #1*** (`4 PA`, marca `×1,5`)
+    4. ***Céfiro*** (`4/1`, sin LdV sobre casilla dist. `2` en `Círculo 2` = `0` TP + `+5 C`)
+    5. ***Chubasco #1*** (`1 PA`)
+    6. ***Chubasco #2*** (`1 PA`)
+    7. ***Aurora*** (`0/2`, **`+180% DI`**)
+    8. ***Laguna #2 ×1,5*** (`4 PA`, **¡NUKE #1 × `+180%` × `1,25`!**)
+    9. ***Drosera 20C*** (`0/1`, **¡NUKE #2 por `0 PA`!**)
+  - **Instant T1 Kill con *Nogdra* (`6 PW` en CaC sin *Domoko* · O `7 PW` a Distancia `3–4` cas.)**:
+    1. ***Nogdra*** **PRIMERO** (`2/2`, `+4 C → 8 C`)
+    2. *Domoko* al Jefe (`0/1` — *solo con `7 PW` a distancia; omítelo en CaC!*)
+    3. ***Istmo*** (`2/1`, `11 C`)
+    4. ***Laguna #1*** (`4 PA`, `15 C`)
+    5. ***Candela*** (`3 PA`, `18 C`)
+    6. ***Chubasco*** (`1 PA`, `19 C`)
+    7. ***Aurora*** (`0/2`, **`+190% DI`**)
+    8. ***Laguna #2 ×1,5*** (`4 PA`, **¡`Laguna ×1,5 + 4× Nogdra` × `+190%` × `1,25`!**)
+    9. ***Drosera 20C*** (`0/1`)
+  - **Techo Absoluto T1 Distancia Instant (`16 PA · 8 PW`, `3–4` cas., `0` ticks)**:
+    1. ***Nogdra*** **PRIMERO** (`2/2`, `+4 C → 8 C`)
+    2. *Domoko* al Jefe (`0/1`)
+    3. ***Istmo*** (`2/1`, `11 C`)
+    4. ***Laguna #1*** (`4 PA`, `15 C`, marca `×1,5`)
+    5. ***Laguna #2 ×1,5*** (`4 PA`, `19 C`!)
+    6. ***Aurora*** (`0/2`, **`+190% DI`**)
+    7. ***Céfiro*** (`4/1`, **¡`Céfiro + 5× Nogdra` AMBOS × `+190%`!**)
+    8. ***Drosera 19C*** (`0/1`, remate `0 PA`!)
+  - **Techo Absoluto T1 CaC Ronda 1 (`16 PA · 8 PW`, Belaura propia)**:
+    1. ***Nogdra*** **PRIMERO** (`2/2`, `+4 C → 8 C`)
+    2. ***Istmo*** (`2/1`, `11 C`)
+    3. ***Lumen*** (`2 PA`, `13 C`, DoT 2t)
+    4. ***Céfiro*** (`4/1`, `1` casilla detrás = `0` TP + `+5 C` → `18 C`!)
+    5. ***Chubasco*** (`1 PA`, `19 C`)
+    6. ***Aurora*** (`0/2`, **`+190% DI`**)
+    7. ***Hidrólisis*** (`5/1`, **¡`Hidrólisis + 6× Nogdra` × `+190%` + Glifo!**)
+    8. ***Drosera 20C*** (`0/1`, remate `0 PA`!)
+  - **Salas AoE 3 Mobs Instant T1 (`16 PA · 6/7 PW`, Cruz 1)**:
+    1. ***Nogdra*** **PRIMERO** (`2/2`)
+    2. *Domoko* al mob central (`0/1`)
+    3. ***Laguna #1*** (`4 PA`, 3 mobs)
+    4. ***Laguna #2 ×1,5*** (`4 PA`, 3 mobs!)
+    5. ***Aurora*** (`0/2`, **`+160% DI`**)
+    6. ***Hidrólisis*** (`5/1`, **¡`Hidrólisis + 6× Nogdra` × `+160%` a los 3 mobs + Glifo!**)
+    7. ***Chubasco*** (`1 PA`)
+    8. ***Drosera 17C*** (`0/1` — *con `7 PW`; con `6 PW` terminas en 7 y guardas `17 C`!*)
 
 ### ~~#5 Belíade Púrpura III (Full DPS)~~
 - ~~**Hechizos activos (`18/18`)**: baraja completa.~~
@@ -872,7 +924,12 @@
     5. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
     6. ***Hidrólisis*** (`5/1`, + `6× Nogdra` + **¡PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
     7. *Chubasco* (`1 PA`, con 14 PA → + `1× Nogdra`!)
-    - *Turno 3 (*Nogdra* sigue activo 2/2!)*: `Istmo (2/1) → Laguna #1 (4) → Laguna #2 ×1,5 (4) → Pirólisis (4/1)` (o `3× Chubasco`)!
+  - **Turno 3 (*Nogdra* sigue activo 2/2 — `14 PA`, `2–3 PW`)**:
+    1. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC!*)
+    2. ***Istmo*** (`2/1`, `+25% DI` sufrido + `3× Nogdra`)
+    3. ***Laguna #1*** (`4 PA`, marca `×1,5` + `4× Nogdra`)
+    4. ***Laguna #2 ×1,5*** (`4 PA`, + `4× Nogdra`!)
+    5. ***Pirólisis*** (`4/1`, + `5× Nogdra`) *(o ***Candela*** `3 PA` + *Chubasco* `1 PA` / `3× Chubasco` si guardas PW para T4!)*
 
 ### ~~#5 Belíade Púrpura III (Full DPS)~~
 - ~~**Hechizos activos (`18/18`)**: baraja completa.~~
@@ -1168,10 +1225,34 @@
     6. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #2** `264,8` crit Cruz 1 + `66,2` *Nogdra*!)
     7. ***Drosera 20C*** (`0/1`, **Nuke #3** `228,0` crit Luz + `13,25` *Nogdra* por `0 PA`!)
     8. *Chubasco* (`1 PA`, `63,8` crit + `16,6` *Nogdra*!)
-    - *Inicio Turno 2 del Jefe*: **¡EXPLOSIÓN DE DOBLE GLIFO (`244,9 × 2`) + *Lumen* (`152`) = `641,8` crit Indirecto con `+60%` de *Ruina + Valor añadido*!** *(En T3 con *Nogdra* 2/2: `Domoko → Istmo → Laguna #1 → Laguna #2 ×1,5 → Pirólisis`; en T4 vuelve Círculo 2 + *Lumen* y repites el bucle!)*
-  - **⚡ Modo T1 Burst (`14 PA`, ver los 7 combos en `deep_research_turquesa_dps.md`)**:
-    - *Instant T1 Kill dist. (`7 PW`, `0` ticks)*: `Nogdra (2/2, ¡PRIMERO!) → Domoko (0/1) → Istmo (2/1) → Laguna #1 (4) → 2× Chubasco (2) → Aurora (0/2, +170%) → Laguna #2 ×1,5 (4) → Drosera 20C (0/1)`.
-    - *Híbrido R1 → Doble Glifo T2 (`7/6 PW`)*: `Domoko (0/1) → Istmo (2/1) → Hidrólisis (5/1, Glifo #1) → Céfiro (4/1) → Lumen (2) → Aurora (0/2, +200%) → Drosera 20C (0/1) → Chubasco (1)`.
+    - *Inicio Turno 2 del Jefe*: **¡EXPLOSIÓN DE DOBLE GLIFO (`244,9 × 2`) + *Lumen* (`152`) = `641,8` crit Indirecto con `+60%` de *Ruina + Valor añadido*!**
+  - **Turno 3 (*Nogdra* sigue activo 2/2 — `14 PA`, `2–3 PW`)**:
+    1. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC!*)
+    2. ***Istmo*** (`2/1`, `+25% DI` sufrido + `49,7` *Nogdra*)
+    3. ***Laguna #1*** (`4 PA`, marca `×1,5` + `66,2` *Nogdra*)
+    4. ***Laguna #2 ×1,5*** (`4 PA`, `264,8` crit + `66,2` *Nogdra*!)
+    5. ***Pirólisis*** (`4/1`, `220,6` + `82,8` *Nogdra*) *(o ***Candela*** `3 PA` + *Chubasco* `1 PA` si guardas PW!)*
+    - *Turno 4*: vuelve Belaura `Círculo 2` + *Lumen* → repites el bucle desde **Turno 1**!
+  - **⚡ Modo T1 Burst (`14 PA` — si juegas `16 PA` usa los combos de Franja 80 o ver `deep_research_turquesa_dps.md`)**:
+    - **Instant T1 Kill a Distancia (`14 PA · 7 PW`, `0` ticks)**:
+      1. ***Nogdra*** **PRIMERO** (`2/2`, `+4 C → 8 C`)
+      2. *Domoko* (`0/1`, al **Jefe**)
+      3. ***Istmo*** (`2/1`, `+25% DI` sufrido)
+      4. ***Laguna #1*** (`4 PA`, marca `×1,5`)
+      5. ***Chubasco #1*** (`1 PA`)
+      6. ***Chubasco #2*** (`1 PA`)
+      7. ***Aurora*** sobre ti misma (`0/2`, **`+170% DI`**)
+      8. ***Laguna #2 ×1,5*** (`4 PA`, **¡`Laguna ×1,5 + 4× Nogdra` × `+170%`!**)
+      9. ***Drosera 20C*** (`0/1`, **remate `0 PA`**!)
+    - **Híbrido R1 → Doble Glifo T2 (`14 PA · 7 PW` dist. / `6 PW` CaC)**:
+      1. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC!*)
+      2. ***Istmo*** (`2/1`, `+25% DI` sufrido)
+      3. ***Hidrólisis*** (`5/1`, **Glifo #1 `Círculo 2` × 2t!**)
+      4. ***Céfiro*** (`4/1`, sin LdV sobre casilla dist. `2` en `Círculo 2` = `0` TP!)
+      5. ***Lumen*** (`2 PA`, DoT 2t)
+      6. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`**)
+      7. ***Drosera 20C*** (`0/1`, **¡Nuke × `+200%` por `0 PA`!**)
+      8. ***Chubasco*** (`1 PA`)
 
 ### ~~#5 Belíade Púrpura III (Full DPS)~~
 - ~~**Hechizos activos (`18/18`)**: baraja completa.~~
@@ -1759,11 +1840,41 @@
     6. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #2** `264,8` crit Cruz 1 + `66,2` *Nogdra*!)
     7. ***Drosera 20C*** (`0/1`, **Nuke #3** `228,0` crit Luz + `13,25` *Nogdra* por `0 PA`!)
     8. *Chubasco* (`1 PA`, `63,8` crit + `16,6` *Nogdra*!)
-    - *Ciclo T3 → T5*: **T3 (*Nogdra* 2/2 activo!)**: `Domoko (0/1) → Istmo (2/1) → Laguna #1 (4) → Laguna #2 ×1,5 (4) → Pirólisis (4/1)` *(si Marfil te da *Nascens* `+4 PA +2 PW` = `16 PA`, sumas `2× Chubasco`)*. **T4**: vuelve `Círculo 2` + *Lumen* → repites T1 (`Aurora` + `Glifo #1`) y en **T5** repites T2 (**Doble Glifo**)!
-  - **⚡ Modo T1 Burst (`14 PA`, ver los 7 combos completos en `deep_research_turquesa_dps.md`)**:
-    - *Instant T1 Kill dist. (`7 PW`, `0` ticks)*: `Nogdra (2/2, ¡PRIMERO!) → Domoko (0/1) → Istmo (2/1) → Laguna #1 (4) → 2× Chubasco (2) → Aurora (0/2, +170%) → Laguna #2 ×1,5 (4) → Drosera 20C (0/1)`.
-    - *Techo Absoluto CaC (`8 PW`, Belaura propia)*: `Nogdra (2/2) → Istmo (2/1) → Hidrólisis (5/1) → Aurora (0/2, +170%) → Céfiro (4/1, 1 casilla detrás) → Chubasco (1) → Drosera 20C (0/1)`.
-    - *Híbrido R1 → Doble Glifo T2 (`7/6 PW`)*: `Domoko (0/1) → Istmo (2/1) → Hidrólisis (5/1, Glifo #1) → Céfiro (4/1) → Lumen (2) → Aurora (0/2, +200%) → Drosera 20C (0/1) → Chubasco (1)`.
+  - **Turno 3 (*Nogdra* sigue activo 2/2 — `14 PA`, o `16 PA` con *Nascens* de Marfil)**:
+    1. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC!*)
+    2. ***Istmo*** (`2/1`, `+25% DI` sufrido + `49,7` *Nogdra*)
+    3. ***Laguna #1*** (`4 PA`, marca `×1,5` + `66,2` *Nogdra*)
+    4. ***Laguna #2 ×1,5*** (`4 PA`, `264,8` crit + `66,2` *Nogdra*!)
+    5. ***Pirólisis*** (`4/1`, `220,6` + `82,8` *Nogdra*) *(con `16 PA` sumas `2× Chubasco` `2 PA`!)*
+    - *Ciclo T4–T5*: en **T4** vuelve `Círculo 2` + *Lumen* → repites **Turno 1** (`Aurora` + `Glifo #1`) y en **T5** repites **Turno 2** (**Doble Glifo**)!
+  - **⚡ Modo T1 Burst (`14 PA` — si juegas `16 PA` usa los combos de Franja 80 o ver `deep_research_turquesa_dps.md`)**:
+    - **Instant T1 Kill a Distancia (`14 PA · 7 PW`, `0` ticks)**:
+      1. ***Nogdra*** **PRIMERO** (`2/2`, `+4 C → 8 C`)
+      2. *Domoko* (`0/1`, al **Jefe**)
+      3. ***Istmo*** (`2/1`, `+25% DI` sufrido)
+      4. ***Laguna #1*** (`4 PA`, marca `×1,5`)
+      5. ***Chubasco #1*** (`1 PA`)
+      6. ***Chubasco #2*** (`1 PA`)
+      7. ***Aurora*** sobre ti misma (`0/2`, **`+170% DI`**)
+      8. ***Laguna #2 ×1,5*** (`4 PA`, **¡`Laguna ×1,5 + 4× Nogdra` × `+170%`!**)
+      9. ***Drosera 20C*** (`0/1`, **remate `0 PA`**!)
+    - **Techo Absoluto CaC (`14 PA · 8 PW`, Belaura propia)**:
+      1. ***Nogdra*** **PRIMERO** (`2/2`, `+4 C → 8 C`)
+      2. ***Istmo*** (`2/1`, `+25% DI` sufrido)
+      3. ***Hidrólisis*** (`5/1`, Glifo + `6× Nogdra`)
+      4. ***Aurora*** sobre ti misma (`0/2`, **`+170% DI`**)
+      5. ***Céfiro*** (`4/1`, `1` casilla detrás = `0` TP + **¡`Céfiro + 5× Nogdra` × `+170%`!**)
+      6. ***Chubasco*** (`1 PA`)
+      7. ***Drosera 20C*** (`0/1`, **remate `0 PA`**!)
+    - **Híbrido R1 → Doble Glifo T2 (`14 PA · 7 PW` dist. / `6 PW` CaC)**:
+      1. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC!*)
+      2. ***Istmo*** (`2/1`, `+25% DI` sufrido)
+      3. ***Hidrólisis*** (`5/1`, **Glifo #1 `Círculo 2` × 2t!**)
+      4. ***Céfiro*** (`4/1`, sin LdV sobre casilla dist. `2` en `Círculo 2` = `0` TP!)
+      5. ***Lumen*** (`2 PA`, DoT 2t)
+      6. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`**)
+      7. ***Drosera 20C*** (`0/1`, **¡Nuke × `+200%` por `0 PA`!**)
+      8. ***Chubasco*** (`1 PA`)
 
 ### ~~#5 Belíade Púrpura III (Full DPS)~~
 - ~~**Hechizos activos (`18/18`)**: baraja completa.~~
