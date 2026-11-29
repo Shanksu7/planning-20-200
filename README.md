@@ -9,7 +9,7 @@
 >   - **Pasivas (los 6 personajes)**: `1` (`Nv. 20`) · `2` (`Nv. 35`) · `3` (`Nv. 50–95`) · `4` (`Nv. 110–140`) · `5` (`Nv. 155–185`) · `6` (`Nv. 200`).
 > - **Claves tácticas de tu setup**:
 >   1. **`#1 Aniripsa` abre la ronda**: puede *Desfasar* antes que cualquier enemigo, levantar caídos y aplicar *Revitalización* (`+DI`), *Súper Cunejo* y *Corrosana* (`+30%` en 3 golpes directos mono) antes de que pegue nadie.
->   2. **`#2 Feca` sin *Bastón* (es solo melé)**: buffea al **Tymador Distancia** con ***Meteorito*** (`3 PA`: `+20% GC + Estabilizado` al instante con *Maestro de los Escudos*, y **`+15% DI` universal** desde Nv. 75 con *Escudos Elementales*!) + ***Gota / Filo Abisal*** (`2 PA`: **`+1 Alcance`** desde Nv. 75!).
+>   2. **`#2 Feca` 100% Tanque, Control y Escudos Seguros (SIN asumir *Meteorito* sobre tus DPS!)**: *Bastón* es solo melé, y ***Meteorito* aplica *Estabilizado*** (bloquea *Ardid/Evanescencia* del Tymador y *Candela/Luz Mala/Ánima* de tus Belíades, así que **solo úsalo en situaciones puntuales** o sobre el propio Feca!). En el plan realista, el Feca se concentra en **clavar al Jefe (*Provocación / Tormenta / Magnetismo*), proteger (*Pacificación / Bastión / Muralla / Orbe / Égida / Inmune / Tregua*) y dar `+1 Alcance` sin estabilizar con *Gota / Filo Abisal* (Nv. 75+)**.
 >   3. **Fuego amigo en las Belauras en área**: *Ébano y Turquesa* sí maldicen aliados/invocaciones dentro del área (Feca en diagonal fuera de Cruz 1 de *Nogdra*; **los Glifos Hidrólisis de Turquesa tienen `0%` fuego amigo**, solo dañan enemigos y solo curan aliados!); *Marfil* (~~y *Púrpura*~~) sí buffean enemigos dentro del área (siempre en tu retaguardia!). ***Nascens*** es monoobjetivo, 100% seguro y **NO dispara Cantos**.
 >   4. **Roles exactos del trío Belíade y orden sagrado (`#3 → #4 → #5 → #6`)**: **`#3 Ébano`** abre como **Support + Sub-DPS** (`-200 Res / -50% Ant.` + *Lumen* sin LdV + giro de espalda *Arcosa* + *Nogdra*); **`#4 Marfil`** juega **Full Support** (*Nascens* `+4 PA +2 PW` al Tymador en T1 y flexible Tymador / Turquesa DPS en T3, y al cerrar su turno entrega **`+2 PA` y `+1/+2 PW` constantes a `#5 Turquesa` DESDE TURNO 1!**); y **`#5 Turquesa`** juega **Full DPS Doble Glifo + *Nogdra* T2** a `14 PA` constantes (planta **Glifo #1 `Círculo 2`** en T1 SIN *Nogdra* y apila **Glifo #2 `Cruz 1`** encima en T2 CON *Nogdra*, mientras recorta `-25/-35% DI` y `-35% GC` al Jefe y cura al Feca! ~~*#5 Púrpura* queda tachada sin eliminar*~~).
 
@@ -34,11 +34,11 @@
 ### #2 Feca
 - **Hechizos activos (`8`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Orbe Defensivo, Muralla, Inmune* *(cambia Avalancha por Tregua si el jefe pega en zona)*.
 - **Pasiva (`1/6`)**: **Maestro de los Escudos (Nv. 20)**.
-- **Por qué se lleva así y su rol**: Tanque y buffer de crítico al instante. ***Meteorito (`3 PA`)*** con *Maestro de los Escudos* da **Estabilizado + `+20% GC` + `+20% Ant.`** al Tymador Distancia desde Nv. 20, y *Tormenta* acerca enemigos a las Belíades que aún no tienen *Domoko*.
+- **Por qué se lleva así y su rol**: Tanque y posicionador puro. *Tormenta* acerca enemigos a las Belíades que aún no tienen *Domoko*, y *Bastión / Muralla / Orbe / Inmune* aseguran la supervivencia *(usa *Meteorito* sobre el propio Feca o solo si buscas *Estabilizado* a propósito — nunca por defecto sobre aliados que necesiten TP/swaps!)*.
 - **Rotación (`7–8 PA`)**:
   - **Turno 1**:
     1. *Tormenta* (`3 PA`, atrae enemigo al Feca)
-    2. ***Meteorito*** (`3 PA`, al Tymador Distancia → `+20% GC`!)
+    2. *Orbe Defensivo* (`3 PA`, sobre el propio Feca) *(o *Meteorito* sobre ti si necesitas Estabilizado)*
     3. *Bastión* (`2 PA`, al aliado expuesto)
   - **Turno 2**:
     1. *Muralla* (`3 PA`)
@@ -114,7 +114,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`8` + barra fija de Bombas/Detonación/Dinamita/Ardid/Tymobot)**: *Bomba Pegajosa, Ejecución, Cruce, Llamambrada, Bala Emplomada, Arcabuz, Golpe Rápido, Patada*.
 - **Pasiva (`1/6`)**: **Artificiero (Nv. 20)**.
-- **Por qué se lleva así y su rol**: Hipercarry a distancia. *Arcabuz* (`1–6` alc., rebotes en bombas), *Cruce* (`2–10` diagonal), *Bala Emplomada* (`1–5`) y *Llamambrada* (`1–5`) te permiten detonar desde tu Zona Azul con `+2 PA +2 PW` (Marfil), ~~`+45% DI +25% GC` (Púrpura)~~ + Jefe a `-25/-35% DI` y `-35% GC` (Turquesa), `+20% GC` (*Meteorito*) y *Revitalización*.
+- **Por qué se lleva así y su rol**: Hipercarry a distancia. *Arcabuz* (`1–6` alc., rebotes en bombas), *Cruce* (`2–10` diagonal), *Bala Emplomada* (`1–5`) y *Llamambrada* (`1–5`) te permiten detonar desde tu Zona Azul con `+2 PA +2 PW` (Marfil), ~~`+45% DI +25% GC` (Púrpura)~~ + Jefe a `-25/-35% DI` y `-35% GC` (Turquesa), *Revitalización* (`+DI`) y el Jefe a `-100 Res` (Ébano) y `-15% DI / -25% GC` (Turquesa).
 - **Rotación (`9–10 PA` con Marfil)**:
   - **Turno 1**:
     1. 2 Bombas (fuego/tierra)
@@ -149,11 +149,11 @@
 ### #2 Feca
 - **Hechizos activos (`9`)**: *Meteorito, Gota, Filo Abisal (🆕), Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación (🆕), Inmune* *(cambia Filo Abisal por Tregua si el jefe pega AoE letal)*.
 - **Pasivas (`2/6`)**: **Maestro de los Escudos (Nv. 20)** · **Trato Pacifista (Nv. 30) (🆕)** *(alt. **Conocimiento del Mapa (Nv. 35)**)*.
-- **Por qué se lleva así y su rol**: Entra ***Pacificación*** (`0 PA 1 PW`, clava el DI del Jefe al `30%`) mientras ***Meteorito*** (`3 PA`) sigue dando `+20% GC + Estabilizado` instantáneo al Tymador Distancia y *Trato Pacifista* dispara tus armaduras.
+- **Por qué se lleva así y su rol**: Entra ***Pacificación*** (`0 PA 1 PW`, clava el DI del Jefe al `30%`) y *Trato Pacifista* dispara tus armaduras *(evita estabilizar aliados con *Meteorito* salvo necesidad puntual)*.
 - **Rotación (`8–9 PA`)**:
   - **Turno 1**:
     1. *Tormenta* (`3 PA`, atrae al Jefe)
-    2. ***Meteorito*** (`3 PA`, al Tymador Distancia)
+    2. *Muralla* (`3 PA`, armadura/defensa sobre el Feca)
     3. *Bastión* (`2 PA`)
     4. *Pacificación* (`0/1`, si hace falta)
   - **Turno 2**:
@@ -270,11 +270,11 @@
 ### #2 Feca
 - **Hechizos activos (`10`)**: *Meteorito, Gota, Filo Abisal, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación (🆕), Inmune* *(cambia Filo Abisal por Tregua en jefes de burst AoE)*.
 - **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Trato Pacifista (Nv. 30)** · **Conocimiento del Mapa (Nv. 35) (🆕)** *(alt. **Piel Rocosa (Nv. 50)**)*.
-- **Por qué se lleva así y su rol**: Entra ***Provocación*** (`4 PA 1 PW`, estabiliza y clava al Jefe en el Feca!) mientras ***Meteorito*** (`3 PA`) sigue inyectando `+20% GC + Estabilizado` al Tymador Distancia.
+- **Por qué se lleva así y su rol**: Entra ***Provocación*** (`4 PA 1 PW`, estabiliza y clava al Jefe en el Feca!) junto a *Pacificación*, *Muralla*, *Bastión* e *Inmune*.
 - **Rotación (`9–10 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, clava al Jefe)
-    2. ***Meteorito*** (`3 PA`, al Tymador)
+    2. *Muralla* (`3 PA`, sobre el Feca)
     3. *Bastión* (`2 PA`)
     4. *Pacificación* (`0/1`)
   - **Turno 2**:
@@ -359,7 +359,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`10` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia (🆕)*.
 - **Pasivas (`3/6`)**: **Artificiero (Nv. 20)** · **Bombas Elementales (Nv. 35)** · **Bomber Fan (Nv. 45) (🆕)** *(alt. **Tiro Sorpresa (Nv. 50)**)*.
-- **Por qué se lleva así y su rol**: A Nv. 50 ya dispara con **`13–14 PA y 8+ PW`** sobre `-200 Res`, *Corrosana*, `+20% GC` (*Meteorito*) + *Revitalización* + Jefe desarmado por Turquesa *(~~Belaura Púrpura~~)*! *Bomber Fan* protege tus bombas y devuelve PW al explotar.
+- **Por qué se lleva así y su rol**: A Nv. 50 ya dispara con **`13–14 PA y 8+ PW`** sobre `-200 Res`, *Corrosana*, *Revitalización* (`+DI`) + *Corrosana* + Jefe a `-200 Res` y desarmado por Turquesa! *Bomber Fan* protege tus bombas y devuelve PW al explotar.
 - **Rotación (`13–14 PA`)**:
   - **Turno 1**:
     1. 3 Bombas
@@ -401,8 +401,8 @@
 - **Rotación (`10 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador Distancia)
-    3. *Muralla* (`3 PA`)
+    2. *Muralla* (`3 PA`, sobre el Feca)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
@@ -509,7 +509,7 @@
 ---
 
 ## Franja 80
-*Ranuras reales: **3 pasivas** en los 6 personajes · **12/12 activos COMPLETOS** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. **¡Gran salto en Feca (`Escudos Elementales [75]`): *Meteorito* ya da `+15% DI +20% GC` y *Gota* ya da `+1 Alcance` al Tymador Distancia!** Recursos base: `~10–11 PA, 6–7 PW`.*
+*Ranuras reales: **3 pasivas** en los 6 personajes · **12/12 activos COMPLETOS** en Aniripsa/Feca/Tymador · **18/18 activos** en las 3 Belíades. **¡Gran salto en Feca (`Escudos Elementales [75]`): *Gota / Filo Abisal* ya dan `+1 Alcance` limpio al Tymador Distancia (sin estabilizarlo) y *Muralla / Orbe* dan `+1 PM`!** Recursos base: `~10–11 PA, 6–7 PW`.*
 
 ### #1 Aniripsa
 - **Hechizos activos (`12/12`)**: *Corrosana, Revitalización, Reconstitución, Vínculo de Amistad, Desfase, Prohibición, Llama Purificadora (🆕), Palabra Sanadora, Vivificación, Fuego Guardián, Psicosis, Anisurrección*.
@@ -529,18 +529,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Volcán (🆕), Gota, Filo Abisal, Tormenta, Avalancha (🆕), Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Inmune* *(cambia Avalancha/Volcán por **Égida** o **Tregua** en jefes de burst)*.
 - **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75) (🆕)** · **Glifos Persistentes (Nv. 60)** *(alt. **Trato Pacifista (Nv. 30)**)*.
-- **Por qué se lleva así y su rol**: **¡Boom de sinergia con Tymador Distancia!** Con ***Escudos Elementales (75)*** + *Maestro de los Escudos*, ***Meteorito (`3 PA`)*** otorga al instante **`+15% DI` (universal) + `+20% GC` + Estabilizado**, y ***Gota (`2 PA`)*** otorga **`+1 de Alcance`** al Tymador Distancia!
+- **Por qué se lleva así y su rol**: Con ***Escudos Elementales (75)***, ***Gota / Filo Abisal (`2 PA`)*** otorgan **`+1 de Alcance`** limpio al Tymador Distancia **sin estabilizarlo**, y *Muralla / Orbe* dan `+1 PM` al Feca! *(Reserva *Meteorito* para el propio Feca o situaciones donde sí quieras *Estabilizado*.)*
 - **Rotación (`10–11 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!)
-    2. ***Meteorito*** (`3 PA`, al Tymador → `+15% DI +20% GC`!)
-    3. ***Gota*** (`2 PA`, al Tymador → `+1 Alc`!)
+    2. ***Gota*** (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Muralla* (`3 PA`, `+1 PM`!)
     2. *Bastión* (`2 PA`)
     3. *Inmune* (`2 PA`)
-    4. *Meteorito* (`3 PA`, a `#5 Turquesa` *(~~`#5 Púrpura`~~)*!)
+    4. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
 
 ### #3 Belíade Ébano III (Support + Sub-DPS)
 - **Hechizos activos (`18/18`)**: baraja completa.
@@ -581,7 +581,7 @@
 ### #5 Belíade Turquesa III (Full DPS — `+2 PA` de Marfil)
 - **Hechizos activos (`18/18`)**: baraja completa.
 - **Pasivas (`3/6`)**: **Canto Turquesa (Turquesa III)** · **Luz de Congregación (Marfil I)** · **Ancla de las Tinieblas (Ébano II)** *(alt. `0%` pérdida de PdV: **Talaso + Luz de Congregación + Ancla**)*.
-- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2** con **`12–13 PA` constantes** (`+2` Marfil), ahora además potenciada en Turno 2 por ***Meteorito* del Feca (`+15% DI + +20% GC`)** para asegurar **100% GC en *Nogdra*, *Laguna #2 ×1,5* e *Hidrólisis* (`Glifo #2` a ×1,25)**!
+- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2** con **`12–13 PA` constantes** (`+2` Marfil) sin depender de ningún buff del Feca (solo el `+2 PA` constante de Marfil)!
 - **Rotación (`10–11` base + `2` Marfil = `12–13 PA` desde T1)**:
   - **Turno 1 (`12–13 PA, 2 PW` — SIN *Nogdra* → Glifo #1 `Círculo 2`)**:
     1. *Domoko* (`0/1`, al **Jefe**)
@@ -590,7 +590,7 @@
     4. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!)
     5. `1–2× Chubasco` (`1–2 PA` → **`20/20 Cargas`** y mete mobs al Glifo!)
   - **Turno 2 (`12–13 PA, 6 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2`!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC con *Meteorito* Feca → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
+    1. ***Nogdra*** (`2/2`, 100% GC propio → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
     2. ***Aurora*** sobre ti misma (`0/2`, `+200% DI` sin gastar Cargas!)
     3. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** Cruz 1 + `4× Nogdra`!)
     4. ***Drosera 20C*** (`0/1`, **Nuke #2 por `0 PA`** + proc *Nogdra*!)
@@ -621,7 +621,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada (🆕), Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
 - **Pasivas (`3/6`)**: **Artificiero (Nv. 20)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75) (🆕)** *(alt. **Barril (Nv. 65)** o **Pared de Pólvora (Nv. 80)** — ¡evita Hoja Oxidada en Distancia puro para conservar tu alcance modificable!)*.
-- **Por qué se lleva así y su rol**: Deck completo de 12 hechizos de Distancia/Bombas; *Desminador* hace que ***Ardid* cueste `0 PA`** al cambiar con bombas, disparando con `+1 Alc` (*Gota*) + `+15% DI / +20% GC` (*Meteorito*) + ~~`+45% DI / +25% GC` (Púrpura)~~ + *Revitalización* + Jefe desarmado por Turquesa + `+4 PA / +2 PW` (Marfil)!
+- **Por qué se lleva así y su rol**: Deck completo de 12 hechizos de Distancia/Bombas; *Desminador* hace que ***Ardid* cueste `0 PA`** al cambiar con bombas, disparando con `+1 Alc` (*Gota*) + *Revitalización* + *Corrosana* + Jefe desarmado por Turquesa + `+4 PA / +2 PW` (Marfil)!
 - **Rotación (`14–15 PA`)**:
   - **Turno 1**:
     1. 3 Bombas
@@ -662,19 +662,19 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Filo Abisal, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo (🆕)* *(cambia Avalancha o Filo Abisal por **Inmune** / **Tregua** en jefes de burst)*.
 - **Pasivas (`3/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90) (🆕)**.
-- **Por qué se lleva así y su rol**: Tanque con autorregeneración (*Protector del Rebaño*), posicionamiento global (*Magnetismo*) y buffs instantáneos para Tymador Distancia (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Por qué se lleva así y su rol**: Tanque con autorregeneración (*Protector del Rebaño*), posicionamiento global (*Magnetismo*) y `+1 Alc` limpio con *Gota* al Tymador Distancia (sin estabilizarlo!).
 - **Rotación (`10–11 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!) o *Tormenta* (`3 PA`)
     2. *Magnetismo* (`2 PA`)
-    3. ***Meteorito*** (`3 PA`, Tymador)
-    4. ***Gota*** (`2 PA`, Tymador)
+    3. ***Gota*** (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    4. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`)
     3. *Bastión* (`2 PA`)
-    4. *Meteorito* (`3 PA`, a `#5 Turquesa` ~~Púrpura~~)
+    4. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
 
 ### #3 Belíade Ébano III (Support + Sub-DPS)
 - **Hechizos activos (`18/18`)**: baraja completa.
@@ -715,7 +715,7 @@
 ### #5 Belíade Turquesa III (Full DPS — `+2 PA` de Marfil)
 - **Hechizos activos (`18/18`)**: baraja completa.
 - **Pasivas (`3/6`)**: **Canto Turquesa (Turquesa III)** · **Luz de Congregación (Marfil I)** · **Ancla de las Tinieblas (Ébano II)** *(alt. `0%` pérdida de PdV: **Talaso + Luz de Congregación + Ancla**)*.
-- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2** a `12–13 PA` constantes con `#4 Marfil`, combinando `-200 Res` + espalda girada de `#3 Ébano`, *Meteorito* (`+15% DI +20% GC`) de `#2 Feca` en T2, y el Doble Glifo *Hidrólisis* sin fuego amigo!
+- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2** a `12–13 PA` constantes con `#4 Marfil`, combinando `-200 Res` + espalda girada de `#3 Ébano`, y el Doble Glifo *Hidrólisis* sin fuego amigo!
 - **Rotación (`10–11` base + `2` Marfil = `12–13 PA` desde T1)**:
   - **Turno 1 (`12–13 PA, 2 PW` — SIN *Nogdra* → Glifo #1 `Círculo 2`)**:
     1. *Domoko* (`0/1`, al **Jefe**)
@@ -797,18 +797,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune* *(cambia Avalancha por Tregua si hace falta)*.
 - **Pasivas (`4/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30) (🆕 4.ª)** *(alt. **Glifos Persistentes (Nv. 60)**)*.
-- **Por qué se lleva así y su rol**: Une las 4 pasivas de tanqueo + buff instantáneo para Distancia (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Por qué se lleva así y su rol**: Une las 4 pasivas de tanqueo + `+1 Alc` limpio (*Gota*) para tu Tymador Distancia.
 - **Rotación (`11–12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador)
-    3. ***Gota*** (`2 PA`, Tymador)
+    2. *Gota* (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`)
-    3. *Meteorito* (`3 PA`, a `#5 Turquesa` ~~Púrpura~~)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Inmune* (`2 PA`)
 
 ### #3 Belíade Ébano III (Support + Sub-DPS)
@@ -865,7 +865,7 @@
     6. *Chubasco* (`1 PA`, con 14 PA → **`20/20 Cargas`** y `+5 PW` al cerrar sin gastar Cargas!)
     - *Cierre T1*: Belaura Turquesa (`-25% DI, -25% GC, -25% Ant., -2 PM`) se apila sobre Ébano + `70% PdV` en Auto-Berserk!
   - **Turno 2 (`14 PA, 7 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2` + *ISTMO* + *AURORA*!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC con *Meteorito* Feca → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
+    1. ***Nogdra*** (`2/2`, 100% GC propio → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
     2. ***Istmo*** (`2/1`, **`+25% DI` sufrido** + `3× Nogdra`!)
     3. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** sin gastar Cargas + activa Belaura Cruz 1 + **`49% PdV` Berserk**!)
     4. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** Cruz 1 + `4× Nogdra`!)
@@ -902,7 +902,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
 - **Pasivas (`4/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35) (🆕 4.ª)** · **Desminador (Nv. 75)** *(alt. **Barril (Nv. 65)** o **Bomber Fan (Nv. 45)**)*.
-- **Por qué se lleva así y su rol**: Dispara a Distancia con `15–16 PA`, *Kabum*, *Ardid* `0 PA`, `+1 Alc` (*Gota*), `+15% DI / +20% GC` (*Meteorito*), ~~`+45% DI / +25% GC` (Púrpura)~~ + *Revitalización* + Jefe desarmado por Turquesa y la espalda del Jefe girada por Ébano!
+- **Por qué se lleva así y su rol**: Dispara a Distancia con `15–16 PA`, *Kabum*, *Ardid* `0 PA`, `+1 Alc` (*Gota*, sin estabilizar!), *Revitalización* + *Canto Púrpura* de Marfil y la espalda del Jefe girada por Ébano!
 - **Rotación (`15–16 PA`)**:
   - **Turno 1**:
     1. 3 Bombas
@@ -945,18 +945,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune*.
 - **Pasivas (`4/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)**.
-- **Por qué se lleva así y su rol**: Clava a los jefes móviles con *Provocación* (en diagonal al Jefe para quedar fuera de la Cruz 1 de *Nogdra*!) y buffea al Tymador Distancia con *Meteorito* (`+15% DI +20% GC`) + *Gota* (`+1 Alc`).
+- **Por qué se lleva así y su rol**: Clava a los jefes móviles con *Provocación* (en diagonal al Jefe para quedar fuera de la Cruz 1 de *Nogdra*!) y da `+1 Alc` limpio (*Gota*) al Tymador Distancia (sin estabilizarlo!).
 - **Rotación (`11–12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador)
-    3. ***Gota*** (`2 PA`, Tymador)
+    2. *Gota* (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`)
-    3. *Meteorito* (`3 PA`, a `#5 Turquesa` ~~Púrpura~~)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Inmune* (`2 PA`)
 
 ### #3 Belíade Ébano III (Support + Sub-DPS)
@@ -1048,7 +1048,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
 - **Pasivas (`4/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)**.
-- **Por qué se lleva así y su rol**: Dispara a Distancia con `15–16 PA`, `+25–35% DI`, `+20% GC` (*Meteorito* + *Revitalización* + Marfil) *(~~Belaura Púrpura~~)*, `+1 Alc` y *Kabum* contra un Jefe a `-200 Res` y espalda girada; *Bala Emplomada* quita PM extra a jefes corredores!
+- **Por qué se lleva así y su rol**: Dispara a Distancia con `15–16 PA`, *Revitalización* + *Canto Púrpura* de Marfil + `+1 Alc` (*Gota*), `+1 Alc` y *Kabum* contra un Jefe a `-200 Res` y espalda girada; *Bala Emplomada* quita PM extra a jefes corredores!
 - **Rotación (`15–16 PA`)**:
   - **Turno 1**:
     1. 3 Bombas
@@ -1091,18 +1091,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune*.
 - **Pasivas (`4/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)**.
-- **Por qué se lleva así y su rol**: Tanque y buffer Distancia completo a `12 PA` (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Por qué se lleva así y su rol**: Tanque y posicionador completo a `12 PA` + `+1 Alc` limpio (*Gota*) al Tymador Distancia.
 - **Rotación (`12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador)
-    3. ***Gota*** (`2 PA`, Tymador)
+    2. *Gota* (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`)
-    3. *Meteorito* (`3 PA`, a `#5 Turquesa` ~~Púrpura~~)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Inmune* (`2 PA`)
     5. *Magnetismo* (`2 PA`)
 
@@ -1151,23 +1151,27 @@
   - *DPS Seguro (`0 Cantos = 100% PdV` + *Talaso*)*: **Talaso (Turquesa II)** · **Luz de Congregación (Marfil I)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I)**.
 - **Por qué se lleva así y su rol**: **¡Aquí explota el techo absurdo de Turquesa III Full DPS con *Ruina* (`+20%` Indirecto) + *Valor añadido* (hasta `+40%` Indirecto) + *Último instante* (`+30% DI` en *Hidrólisis / Drosera / Istmo*) + *Control del Espacio* (`+15% DI` a `2–4` casillas desde Zona Azul)!** Más de la mitad de tu daño (**Glifo #1 + Glifo #2 + *Lumen* + *Nogdra***) escala con **Indirecto**! *(Maestrías: **Elemental + Crítico + Distancia/Berserk** — NUNCA Zona puro ni Mono puro!)*
 - **Rotación (`12` base + `2` Marfil = `14 PA` TODOS los turnos)**:
-  - **Turno 1 (`14 PA, 3 PW` — SIN *Nogdra* → planta Glifo #1 `Círculo 2`!)**:
-    1. *Domoko* (`0/1`, al **Jefe** — a `3–4` casillas dentro de la Belaura de Marfil!)
+  - **Turno 1 (`14 PA, 5 PW` — Plan A+: *Aurora* T1 + Glifo #1 `Círculo 2` SIN gastar *Drosera*, SIN *Nogdra*!)**:
+    1. *Domoko* (`0/1`, al **Jefe** — óptimo a **`2` casillas** con *Huevo Marfil* a `4` casillas detrás para que *Hidrólisis/Lumen* sumen Cargas; también funciona a `3–4` casillas!)
     2. ***Istmo*** (`2/1`, **`+25% DI` sufrido** al Jefe!)
-    3. ***Hidrólisis*** (`5/1`, `246,4` crit + **Glifo #1 `Círculo 2` × 2t!** + cura al Feca)
-    4. ***Lumen*** (`2 PA`, DoT `152` crit × 2t → carga *Valor añadido*!)
-    5. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!)
-    6. *Chubasco* (`1 PA`, `14 PA` exactos → **`20/20 Cargas`** y `+5 PW` al cerrar!)
-    - *Cierre T1*: Belaura Turquesa (`-25% DI, -25% GC, -25% Ant., -2 PM`) + `70% PdV` (Auto-Berserk); al iniciar T1 del Jefe detonan **Glifo #1 + *Lumen*** cargando *Valor añadido* al máximo!
-  - **Turno 2 (`14 PA, 7 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2` + `Valor añadido +40%`!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC con *Meteorito* Feca → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
-    2. ***Istmo*** (`2/1`, **`+25% DI` sufrido** + `49,7` *Nogdra*!)
-    3. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** sin gastar Cargas + Belaura Cruz 1 + **`49% PdV` Berserk**!)
-    4. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** `264,8` crit Cruz 1 + `66,2` *Nogdra*!)
-    5. ***Drosera 20C*** (`0/1`, **Nuke #2** `228,0` crit Luz + `13,25` *Nogdra* por `0 PA`!)
-    6. ***Hidrólisis*** (`5/1`, `246,4` crit + `99,4` *Nogdra* + **¡PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
-    7. *Chubasco* (`1 PA`, `63,8` crit + `16,6` *Nogdra*!)
-    - *Inicio Turno 2 del Jefe*: **¡EXPLOSIÓN DE DOBLE GLIFO (`244,9 × 2`) + *Lumen* (`152`) = `641,8` crit Indirecto con `+60%` de *Ruina + Valor añadido*!** *(En T3 con *Nogdra* 2/2: `Istmo → Laguna #1 → Laguna #2 ×1,5 → Pirólisis`; en T4 vuelve Círculo 2 + *Lumen* y repites el bucle!)*
+    3. ***Lumen*** (`2 PA`, DoT `152` crit × 2t → carga *Valor añadido*!)
+    4. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!) *(alt. ***Céfiro*** `4/1` a dist. 2 para daño puro!)*
+    5. *Chubasco* (`1 PA`)
+    6. ***Aurora*** sobre ti misma (`0/2`, **`+140% DI` SIN gastar Cargas** + Belaura Turquesa + `70% PdV` Auto-Berserk!)
+    7. ***Hidrólisis*** (`5/1`, **`246,4` crit × `+140% Aurora` × `+25% Istmo` + Glifo #1 `Círculo 2` × 2t!** + cura al Feca + **`20/20 Cargas` a dist. 2** y `8/8 PW` llenos al entrar a T2!)
+  - **Turno 2 (`14 PA, 8 PW` dist. / `7 PW` CaC — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2` + `Valor añadido +40%`!)**:
+    1. ***Nogdra*** **PRIMERO — ANTES DE `Domoko`!** (`2/2`, 100% GC propio → **`+4 Cargas` gratis** hasta `20/20` + Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
+    2. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC para ahorrar `1 PW`!*)
+    3. ***Istmo*** (`2/1`, **`+25% DI` sufrido** + `49,7` *Nogdra*!)
+    4. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** sin gastar Cargas + Belaura Cruz 1 + **`49% PdV` Berserk**!)
+    5. ***Hidrólisis*** (`5/1`, **¡NUKE #1 + DOBLE GLIFO!** `246,4 + 99,4 Nogdra = 345,8` crit × `+200% Aurora` + **¡PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
+    6. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #2** `264,8` crit Cruz 1 + `66,2` *Nogdra*!)
+    7. ***Drosera 20C*** (`0/1`, **Nuke #3** `228,0` crit Luz + `13,25` *Nogdra* por `0 PA`!)
+    8. *Chubasco* (`1 PA`, `63,8` crit + `16,6` *Nogdra*!)
+    - *Inicio Turno 2 del Jefe*: **¡EXPLOSIÓN DE DOBLE GLIFO (`244,9 × 2`) + *Lumen* (`152`) = `641,8` crit Indirecto con `+60%` de *Ruina + Valor añadido*!** *(En T3 con *Nogdra* 2/2: `Domoko → Istmo → Laguna #1 → Laguna #2 ×1,5 → Pirólisis`; en T4 vuelve Círculo 2 + *Lumen* y repites el bucle!)*
+  - **⚡ Modo T1 Burst (`14 PA`, ver los 7 combos en `deep_research_turquesa_dps.md`)**:
+    - *Instant T1 Kill dist. (`7 PW`, `0` ticks)*: `Nogdra (2/2, ¡PRIMERO!) → Domoko (0/1) → Istmo (2/1) → Laguna #1 (4) → 2× Chubasco (2) → Aurora (0/2, +170%) → Laguna #2 ×1,5 (4) → Drosera 20C (0/1)`.
+    - *Híbrido R1 → Doble Glifo T2 (`7/6 PW`)*: `Domoko (0/1) → Istmo (2/1) → Hidrólisis (5/1, Glifo #1) → Céfiro (4/1) → Lumen (2) → Aurora (0/2, +200%) → Drosera 20C (0/1) → Chubasco (1)`.
 
 ### ~~#5 Belíade Púrpura III (Full DPS)~~
 - ~~**Hechizos activos (`18/18`)**: baraja completa.~~
@@ -1240,18 +1244,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Avalancha, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune*.
 - **Pasivas (`5/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60) (🆕 5.ª)** *(alt. **Pastor (Nv. 65)**)*.
-- **Por qué se lleva así y su rol**: Muro completo para dimensiones de Nv. 155 + buffs Distancia instantáneos (*Meteorito* `+15% DI +20% GC` + *Gota* `+1 Alc`).
+- **Por qué se lleva así y su rol**: Muro completo para dimensiones de Nv. 155 + `+1 Alc` limpio (*Gota*) al Tymador Distancia (sin estabilizar).
 - **Rotación (`12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador)
-    3. ***Gota*** (`2 PA`, Tymador)
+    2. *Gota* (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`)
-    3. *Meteorito* (`3 PA`, a `#5 Turquesa` ~~Púrpura~~)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Inmune* (`2 PA`)
 
 ### #3 Belíade Ébano III (Support + Sub-DPS)
@@ -1386,12 +1390,12 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune, Tregua (🆕 fija)* *(sale Avalancha para llevar Inmune + Tregua a la vez)*.
 - **Pasivas (`5/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60)**.
-- **Por qué se lleva así y su rol**: Doble salvavidas (*Inmune + Tregua*) + *Pacificación* + buffs Distancia (*Meteorito + Gota*).
+- **Por qué se lleva así y su rol**: Doble salvavidas (*Inmune + Tregua*) + *Pacificación* + `+1 Alc` limpio (*Gota*) al Tymador Distancia.
 - **Rotación (`12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador)
-    3. ***Gota*** (`2 PA`, Tymador)
+    2. *Gota* (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
@@ -1452,7 +1456,7 @@
     5. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!)
     6. *Chubasco* (`1 PA` → **`20/20 Cargas`**!)
   - **Turno 2 (`14 PA, 7 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2`!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC con *Meteorito* Feca → Belaura **Cruz 1**!)
+    1. ***Nogdra*** (`2/2`, 100% GC propio → Belaura **Cruz 1**!)
     2. ***Istmo*** (`2/1`, `+25% DI` sufrido + `3× Nogdra`!)
     3. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** + Belaura Cruz 1!)
     4. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** Cruz 1 + `4× Nogdra`!)
@@ -1531,18 +1535,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune, Tregua*.
 - **Pasivas (`5/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60)**.
-- **Por qué se lleva así y su rol**: Control total de fases de Zinit (*Provocación + Pacificación + Inmune + Tregua + Égida*) + buffs Distancia (*Meteorito + Gota*).
+- **Por qué se lleva así y su rol**: Control total de fases de Zinit (*Provocación + Pacificación + Inmune + Tregua + Égida*) + `+1 Alc` limpio (*Gota*) al Tymador Distancia.
 - **Rotación (`12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador)
-    3. ***Gota*** (`2 PA`, Tymador)
+    2. *Gota* (`2 PA`, al Tymador Distancia → **`+1 Alcance`** sin estabilizar!)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`)
-    3. *Meteorito* (`3 PA`, a `#5 Turquesa` ~~Púrpura~~)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Inmune* (`2 PA`) / *Tregua* (`0/1`)
 
 ### #3 Belíade Ébano III (Support + Sub-DPS)
@@ -1598,7 +1602,7 @@
     5. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!)
     6. *Chubasco* (`1 PA` → **`20/20 Cargas`**!)
   - **Turno 2 (`14 PA, 7 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2`!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC con *Meteorito* Feca → Belaura **Cruz 1**!)
+    1. ***Nogdra*** (`2/2`, 100% GC propio → Belaura **Cruz 1**!)
     2. ***Istmo*** (`2/1`, `+25% DI` sufrido + `3× Nogdra`!)
     3. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** + Belaura Cruz 1!)
     4. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** Cruz 1 + `4× Nogdra`!)
@@ -1634,7 +1638,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
 - **Pasivas (`5/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)** · **Bomber Fan (Nv. 45)**.
-- **Por qué se lleva así y su rol**: Ejecutor de fases a Distancia con `16+ PA` sobre `-200 Res`, *Corrosana*, `+25–35% DI`, `+20% GC` (*Meteorito* + *Revitalización* + Marfil) *(~~Belaura Púrpura~~)*, `+1 Alc` y espalda girada.
+- **Por qué se lleva así y su rol**: Ejecutor de fases a Distancia con `16+ PA` sobre `-200 Res`, *Corrosana*, *Revitalización* + *Canto Púrpura* de Marfil + `+1 Alc` (*Gota*), `+1 Alc` y espalda girada.
 - **Rotación (`16+ PA`)**:
   - **Turno 1**:
     1. 3 Bombas
@@ -1677,18 +1681,18 @@
 ### #2 Feca
 - **Hechizos activos (`12/12`)**: *Meteorito, Gota, Tormenta, Bastión, Muralla, Orbe Defensivo, Pacificación, Provocación, Égida, Magnetismo, Inmune, Tregua* *(cambia Tregua por Avalancha o Filo Abisal en jefes rápidos)*.
 - **Pasivas (`6/6`)**: **Maestro de los Escudos (Nv. 20)** · **Escudos Elementales (Nv. 75)** · **Protector del Rebaño (Nv. 90)** · **Trato Pacifista (Nv. 30)** · **Glifos Persistentes (Nv. 60)** · **Conocimiento del Mapa (Nv. 35) (🆕 6.ª)** *(alt. **Pastor (Nv. 65)** o **Ojo por Ojo (Nv. 55)**)*.
-- **Por qué se lleva así y su rol**: Tanque inmortal + buffer Distancia instantáneo (*Meteorito* `+15% DI +20% GC + Estab.` + *Gota* `+1 Alc`) + doble salvavidas (*Inmune + Tregua + Pacificación*).
+- **Por qué se lleva así y su rol**: Tanque inmortal + `+1 Alc` limpio (*Gota*, sin estabilizar!) + doble salvavidas (*Inmune + Tregua + Pacificación*).
 - **Rotación (`12 PA`)**:
   - **Turno 1**:
     1. *Provocación* (`4/1`, en diagonal!)
-    2. ***Meteorito*** (`3 PA`, Tymador Distancia)
-    3. ***Gota*** (`2 PA`, Tymador Distancia)
+    2. *Muralla* (`3 PA`, sobre el Feca)
+    3. *Muralla* (`3 PA`, `+1 PM` y defensa al Feca)
     4. *Bastión* (`2 PA`)
     5. *Pacificación* (`0/1`)
   - **Turno 2**:
     1. *Égida* (`2/1`)
     2. *Muralla* (`3 PA`, `+1 PM`)
-    3. *Meteorito* (`3 PA`, a `#5 Turquesa` *(~~`#5 Púrpura`~~)*!)
+    3. *Orbe Defensivo* (`3 PA`, defensa extra al Feca)
     4. *Inmune* (`2 PA`)
     5. *Magnetismo* (`2 PA`)
 
@@ -1736,25 +1740,30 @@
 - **Pasivas (`6/6`)**:
   - *DPS Auto-Berserk (Techo Máximo Endgame)*: **Canto Turquesa (Turquesa III)** · **Canto Ébano (Ébano III)** · **Canto Ocre (Ocre III)** · **Luz de Congregación (Marfil I)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I) (🆕 6.ª)** *(alt. **Inflamación (Púrpura II)** si alternas *Pirólisis* en T3)*.
   - *DPS Seguro (`0 Cantos = 100% PdV` + *Talaso*)*: **Talaso (Turquesa II)** · **Luz de Congregación (Marfil I)** · **Ancla de las Tinieblas (Ébano II)** · **Égida de la Fuente (Ocre I)** · **Inflamación (Púrpura II)** · **Aliento de Ignemikhal (Púrpura I) (🆕 6.ª)**.
-- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2 endgame** a **`14 PA` constantes desde Turno 1** (`+2` Marfil) + *Ruina* + *Valor añadido* + *Último instante* + *Control del Espacio*! Apila **Glifo #1 (`Círculo 2`) + Glifo #2 (`Cruz 1`) + *Lumen* (`641,8` base crit Indirecto en T2!)** + **`Laguna #2 ×1,5` (`+200% Aurora`) + `Drosera 20C`** sobre `-200 Res` de Ébano, mientras desarma al Jefe (`-35% DI / -35% GC`) y cura gratis al Feca! *(Para el análisis profundo de todas las variantes, ver `deep_research_turquesa_dps.md`.)*
+- **Por qué se lleva así y su rol**: **Full DPS Doble Glifo + *Nogdra* T2 endgame** a **`14 PA` constantes desde Turno 1** (`+2` Marfil) + *Ruina* + *Valor añadido* + *Último instante* + *Control del Espacio*! Con el **Plan A+** (*Aurora* ya en T1 sin gastar *Drosera*, y en T2 *Nogdra* antes de *Domoko* + *Aurora* sobre *Hidrólisis* potenciando Directo + `6× Nogdra`!) apilas **Glifo #1 (`Círculo 2`) + Glifo #2 (`Cruz 1`) + *Lumen* (`641,8` base crit Indirecto en T2!)** + **`Laguna #2 ×1,5` + `Drosera 20C`** sobre `-200 Res` de Ébano, mientras desarmas al Jefe (`-35% DI / -35% GC`) y curas gratis al Feca! *(Para el análisis profundo de todas las variantes y los 7 combos de T1 Burst, ver `deep_research_turquesa_dps.md`.)*
 - **Rotación (`12` base + `2` Marfil = `14 PA` TODOS los turnos)**:
-  - **Turno 1 (`14 PA, 3 PW` — SIN *Nogdra* → planta Glifo #1 `Círculo 2`!)**:
-    1. *Domoko* (`0/1`, al **Jefe** — a `3–4` casillas dentro de la Belaura de Marfil!)
+  - **Turno 1 (`14 PA, 5 PW` — Plan A+: *Aurora* T1 + Glifo #1 `Círculo 2` SIN gastar *Drosera*, SIN *Nogdra*!)**:
+    1. *Domoko* (`0/1`, al **Jefe** — óptimo a **`2` casillas** con *Huevo Marfil* a `4` casillas detrás para que *Hidrólisis/Lumen* sumen Cargas; también funciona a `3–4` casillas!)
     2. ***Istmo*** (`2/1`, **`+25% DI` sufrido** en toda tu secuencia T1!)
-    3. ***Hidrólisis*** (`5/1`, `246,4` crit + **Glifo #1 `Círculo 2` × 2t!** + cura al Feca)
-    4. ***Lumen*** (`2 PA`, DoT `152` crit × 2t → carga *Valor añadido*!)
-    5. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!)
-    6. *Chubasco* (`1 PA`, `14 PA` exactos → **`20/20 Cargas`** y `+5 PW` al cerrar!)
-    - *Cierre T1*: Belaura Turquesa (`-25% DI, -25% GC, -25% Ant., -2 PM`) se apila sobre Ébano + `70% PdV` en Auto-Berserk!
-  - **Turno 2 (`14 PA, 7 PW`, `20 Cargas` — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2` + `Valor añadido +40%`!)**:
-    1. ***Nogdra*** (`2/2`, 100% GC con *Meteorito* Feca → Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
-    2. ***Istmo*** (`2/1`, **`+25% DI` sufrido** + `49,7` *Nogdra*!)
-    3. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** sin gastar Cargas + Belaura Cruz 1 + **`49% PdV` Berserk**!)
-    4. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #1** `264,8` crit Cruz 1 + `66,2` *Nogdra*!)
-    5. ***Drosera 20C*** (`0/1`, **Nuke #2** `228,0` crit Luz + `13,25` *Nogdra* por `0 PA`!)
-    6. ***Hidrólisis*** (`5/1`, `246,4` crit + `99,4` *Nogdra* + **¡PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
-    7. *Chubasco* (`1 PA`, `63,8` crit + `16,6` *Nogdra*!)
-    - *Ciclo T3 → T5*: **T3 (*Nogdra* 2/2 activo!)**: `Istmo (2/1) → Laguna #1 (4) → Laguna #2 ×1,5 (4) → Pirólisis (4/1)` *(si Marfil te da *Nascens* `+4 PA +2 PW` = `16 PA`, sumas `2× Chubasco`)*. **T4**: vuelve `Círculo 2` + `Lumen` → repites T1 (`Glifo #1`) y en **T5** repites T2 (**Doble Glifo**)!
+    3. ***Lumen*** (`2 PA`, DoT `152` crit × 2t → carga *Valor añadido*!)
+    4. ***Laguna #1*** (`4 PA`, Cruz 1 `-10% DI/GC` + `+50 Res` Feca + marca `×1,5`!) *(alt. ***Céfiro*** `4/1` a dist. 2 para daño puro!)*
+    5. *Chubasco* (`1 PA`)
+    6. ***Aurora*** sobre ti misma (`0/2`, **`+140% DI` SIN gastar Cargas** + Belaura Turquesa + `70% PdV` Auto-Berserk!)
+    7. ***Hidrólisis*** (`5/1`, **`246,4` crit × `+140% Aurora` × `+25% Istmo` + Glifo #1 `Círculo 2` × 2t!** + cura al Feca + **`20/20 Cargas` a dist. 2** y `8/8 PW` llenos al entrar a T2!)
+  - **Turno 2 (`14 PA, 8 PW` dist. / `7 PW` CaC — CON *Nogdra* → ¡DOBLE GLIFO `#1 + #2` + `Valor añadido +40%`!)**:
+    1. ***Nogdra*** **PRIMERO — ANTES DE `Domoko`!** (`2/2`, 100% GC propio → **`+4 Cargas` gratis** hasta `20/20` + Belaura **Cruz 1**, Feca en diagonal = `0%` fuego amigo!)
+    2. *Domoko* (`0/1`, al **Jefe** — *omítelo en CaC para ahorrar `1 PW`!*)
+    3. ***Istmo*** (`2/1`, **`+25% DI` sufrido** + `49,7` *Nogdra*!)
+    4. ***Aurora*** sobre ti misma (`0/2`, **`+200% DI`** sin gastar Cargas + Belaura Cruz 1 + **`49% PdV` Berserk**!)
+    5. ***Hidrólisis*** (`5/1`, **¡NUKE #1 + DOBLE GLIFO!** `246,4 + 99,4 Nogdra = 345,8` crit × `+200% Aurora` + **¡PLANTA GLIFO #2 `Cruz 1` ENCIMA DEL #1!!**)
+    6. ***Laguna #2 ×1,5*** (`4 PA`, **Nuke #2** `264,8` crit Cruz 1 + `66,2` *Nogdra*!)
+    7. ***Drosera 20C*** (`0/1`, **Nuke #3** `228,0` crit Luz + `13,25` *Nogdra* por `0 PA`!)
+    8. *Chubasco* (`1 PA`, `63,8` crit + `16,6` *Nogdra*!)
+    - *Ciclo T3 → T5*: **T3 (*Nogdra* 2/2 activo!)**: `Domoko (0/1) → Istmo (2/1) → Laguna #1 (4) → Laguna #2 ×1,5 (4) → Pirólisis (4/1)` *(si Marfil te da *Nascens* `+4 PA +2 PW` = `16 PA`, sumas `2× Chubasco`)*. **T4**: vuelve `Círculo 2` + *Lumen* → repites T1 (`Aurora` + `Glifo #1`) y en **T5** repites T2 (**Doble Glifo**)!
+  - **⚡ Modo T1 Burst (`14 PA`, ver los 7 combos completos en `deep_research_turquesa_dps.md`)**:
+    - *Instant T1 Kill dist. (`7 PW`, `0` ticks)*: `Nogdra (2/2, ¡PRIMERO!) → Domoko (0/1) → Istmo (2/1) → Laguna #1 (4) → 2× Chubasco (2) → Aurora (0/2, +170%) → Laguna #2 ×1,5 (4) → Drosera 20C (0/1)`.
+    - *Techo Absoluto CaC (`8 PW`, Belaura propia)*: `Nogdra (2/2) → Istmo (2/1) → Hidrólisis (5/1) → Aurora (0/2, +170%) → Céfiro (4/1, 1 casilla detrás) → Chubasco (1) → Drosera 20C (0/1)`.
+    - *Híbrido R1 → Doble Glifo T2 (`7/6 PW`)*: `Domoko (0/1) → Istmo (2/1) → Hidrólisis (5/1, Glifo #1) → Céfiro (4/1) → Lumen (2) → Aurora (0/2, +200%) → Drosera 20C (0/1) → Chubasco (1)`.
 
 ### ~~#5 Belíade Púrpura III (Full DPS)~~
 - ~~**Hechizos activos (`18/18`)**: baraja completa.~~
@@ -1785,7 +1794,7 @@
 ### #6 Tymador (Distancia)
 - **Hechizos activos (`12/12` + barra fija)**: *Bomba Pegajosa, Ejecución, Cruce, Perforación, Llamambrada, Bala Emplomada, Púlsar, Arcabuz, Golpe Rápido, Obliteración, Evanescencia, Imán*.
 - **Pasivas (`6/6`)**: **Artificiero (Nv. 20)** · **Kabum (Nv. 85)** · **Bombas Elementales (Nv. 35)** · **Desminador (Nv. 75)** · **Bomber Fan (Nv. 45)** · **Barril (Nv. 65) (🆕 6.ª)** *(alt. **Tiro Sorpresa (Nv. 50)** o **Pared de Pólvora (Nv. 80)**)*.
-- **Por qué se lleva así y su rol**: Rematador a Distancia definitivo. Entra con **`16+ PA y 8+ PW`** (Marfil + *Súper Cunejo* + *Petulancia*), **`+60–70% DI`**, **`+45% GC`** (*Meteorito* + Belaura Púrpura!), **`+1/+2 Alcance`** (*Gota* + *Palabra Sanadora*), **Estabilizado** y *Corrosana* disparando por la **espalda (`×1.25`)** a un Jefe a **`-200 Res` y `-50% Ant.`**!
+- **Por qué se lleva así y su rol**: Rematador a Distancia definitivo. Entra con **`16+ PA y 8+ PW`** (Marfil + *Súper Cunejo* + *Petulancia*), ***Revitalización* + *Canto Púrpura* de Marfil**, **`+1/+2 Alcance`** (*Gota* + *Palabra Sanadora*), *Corrosana* y **cero dependencias de *Meteorito* del Feca** disparando por la **espalda (`×1.25`)** a un Jefe a **`-200 Res` y `-50% Ant.`**!
 - **Rotación (`16+ PA`)**:
   - **Turno 1**:
     1. 3 Bombas
